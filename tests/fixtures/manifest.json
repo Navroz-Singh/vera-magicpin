@@ -1,0 +1,1185 @@
+{
+  "version": 1,
+  "seed": 20260426,
+  "corpus_sha256": "c488ebe521a916730b7e1737ac2b769d89eb672add863e9145d61e1af07529e5",
+  "kinds": {
+    "research_digest": {
+      "scope": "merchant",
+      "trigger_ids": [
+        "trg_001_research_digest_dentists",
+        "trg_026_research_digest_m_017_dr_rajan_denti",
+        "trg_027_research_digest_m_037_pooja_gym_bang",
+        "trg_028_research_digest_m_019_karim_salon_lu",
+        "trg_029_research_digest_m_050_bharti_pharmac",
+        "trg_030_research_digest_m_002_bharat_dentist"
+      ],
+      "pair_ids": []
+    },
+    "regulation_change": {
+      "scope": "merchant",
+      "trigger_ids": [
+        "trg_002_compliance_dci_radiograph"
+      ],
+      "pair_ids": [
+        "T30"
+      ]
+    },
+    "recall_due": {
+      "scope": "customer",
+      "trigger_ids": [
+        "trg_003_recall_due_priya",
+        "trg_066_recall_due_m_008_zenyoga_gym_ch",
+        "trg_067_recall_due_m_004_glamour_salon_",
+        "trg_068_recall_due_m_050_bharti_pharmac",
+        "trg_069_recall_due_m_035_manisha_gym_de",
+        "trg_070_recall_due_m_045_vinod_pharmaci"
+      ],
+      "pair_ids": [
+        "T28",
+        "T29"
+      ]
+    },
+    "perf_dip": {
+      "scope": "merchant",
+      "trigger_ids": [
+        "trg_004_perf_dip_bharat",
+        "trg_031_perf_dip_m_023_sushma_salon_p",
+        "trg_032_perf_dip_m_020_renu_salon_luc",
+        "trg_033_perf_dip_m_022_renu_salon_ahm",
+        "trg_034_perf_dip_m_047_anil_pharmacie",
+        "trg_035_perf_dip_m_041_akash_gym_hyde"
+      ],
+      "pair_ids": [
+        "T24",
+        "T25"
+      ]
+    },
+    "renewal_due": {
+      "scope": "merchant",
+      "trigger_ids": [
+        "trg_005_renewal_due_bharat",
+        "trg_091_renewal_due_m_048_vinod_pharmaci",
+        "trg_092_renewal_due_m_033_anand_restaura",
+        "trg_093_renewal_due_m_049_komal_pharmaci",
+        "trg_094_renewal_due_m_021_paras_salon_ch",
+        "trg_095_renewal_due_m_039_karan_gym_jaip"
+      ],
+      "pair_ids": []
+    },
+    "festival_upcoming": {
+      "scope": "merchant",
+      "trigger_ids": [
+        "trg_006_festival_diwali",
+        "trg_061_festival_upcoming_m_037_pooja_gym_bang",
+        "trg_062_festival_upcoming_m_015_dr_priya_denti",
+        "trg_063_festival_upcoming_m_037_pooja_gym_bang",
+        "trg_064_festival_upcoming_m_010_sunrisepharm_p",
+        "trg_065_festival_upcoming_m_041_akash_gym_hyde"
+      ],
+      "pair_ids": [
+        "T18",
+        "T19"
+      ]
+    },
+    "wedding_package_followup": {
+      "scope": "customer",
+      "trigger_ids": [
+        "trg_007_bridal_followup_kavya"
+      ],
+      "pair_ids": []
+    },
+    "curious_ask_due": {
+      "scope": "merchant",
+      "trigger_ids": [
+        "trg_008_curious_ask_studio11",
+        "trg_096_curious_ask_due_m_006_southindiancaf",
+        "trg_097_curious_ask_due_m_041_akash_gym_hyde",
+        "trg_098_curious_ask_due_m_039_karan_gym_jaip",
+        "trg_099_curious_ask_due_m_048_vinod_pharmaci",
+        "trg_100_curious_ask_due_m_021_paras_salon_ch"
+      ],
+      "pair_ids": [
+        "T11",
+        "T12"
+      ]
+    },
+    "winback_eligible": {
+      "scope": "merchant",
+      "trigger_ids": [
+        "trg_009_winback_glamour"
+      ],
+      "pair_ids": []
+    },
+    "ipl_match_today": {
+      "scope": "merchant",
+      "trigger_ids": [
+        "trg_010_ipl_match_delhi"
+      ],
+      "pair_ids": [
+        "T21"
+      ]
+    },
+    "review_theme_emerged": {
+      "scope": "merchant",
+      "trigger_ids": [
+        "trg_011_review_theme_late_delivery",
+        "trg_051_review_theme_emerged_m_020_renu_salon_luc",
+        "trg_052_review_theme_emerged_m_035_manisha_gym_de",
+        "trg_053_review_theme_emerged_m_025_salim_salon_mu",
+        "trg_054_review_theme_emerged_m_045_vinod_pharmaci",
+        "trg_055_review_theme_emerged_m_020_renu_salon_luc"
+      ],
+      "pair_ids": []
+    },
+    "milestone_reached": {
+      "scope": "merchant",
+      "trigger_ids": [
+        "trg_012_milestone_mylari",
+        "trg_041_milestone_reached_m_032_mukesh_restaur",
+        "trg_042_milestone_reached_m_030_sandeep_restau",
+        "trg_043_milestone_reached_m_026_karim_salon_ah",
+        "trg_044_milestone_reached_m_026_karim_salon_ah",
+        "trg_045_milestone_reached_m_005_pizzajunction_"
+      ],
+      "pair_ids": [
+        "T22",
+        "T23"
+      ]
+    },
+    "active_planning_intent": {
+      "scope": "merchant",
+      "trigger_ids": [
+        "trg_013_corporate_thali_planning",
+        "trg_016_kids_yoga_program_drafting"
+      ],
+      "pair_ids": [
+        "T01",
+        "T02"
+      ]
+    },
+    "seasonal_perf_dip": {
+      "scope": "merchant",
+      "trigger_ids": [
+        "trg_014_seasonal_acquisition_dip_powerhouse"
+      ],
+      "pair_ids": []
+    },
+    "customer_lapsed_hard": {
+      "scope": "customer",
+      "trigger_ids": [
+        "trg_015_winback_rashmi"
+      ],
+      "pair_ids": [
+        "T13"
+      ]
+    },
+    "trial_followup": {
+      "scope": "customer",
+      "trigger_ids": [
+        "trg_017_kids_yoga_trial_followup_karthik",
+        "trg_086_trial_followup_m_038_pooja_gym_chan",
+        "trg_087_trial_followup_m_050_bharti_pharmac",
+        "trg_088_trial_followup_m_040_karan_gym_ahme",
+        "trg_089_trial_followup_m_043_komal_pharmaci",
+        "trg_090_trial_followup_m_038_pooja_gym_chan"
+      ],
+      "pair_ids": []
+    },
+    "supply_alert": {
+      "scope": "merchant",
+      "trigger_ids": [
+        "trg_018_supply_atorvastatin_recall"
+      ],
+      "pair_ids": []
+    },
+    "chronic_refill_due": {
+      "scope": "customer",
+      "trigger_ids": [
+        "trg_019_chronic_refill_grandfather",
+        "trg_081_chronic_refill_due_m_011_dr_sameer_dent",
+        "trg_082_chronic_refill_due_m_036_roshni_gym_ahm",
+        "trg_083_chronic_refill_due_m_041_akash_gym_hyde",
+        "trg_084_chronic_refill_due_m_031_suresh_restaur",
+        "trg_085_chronic_refill_due_m_030_sandeep_restau"
+      ],
+      "pair_ids": [
+        "T07",
+        "T08"
+      ]
+    },
+    "category_seasonal": {
+      "scope": "merchant",
+      "trigger_ids": [
+        "trg_020_summer_demand_shift"
+      ],
+      "pair_ids": [
+        "T05"
+      ]
+    },
+    "gbp_unverified": {
+      "scope": "merchant",
+      "trigger_ids": [
+        "trg_021_unverified_gbp_sunrise"
+      ],
+      "pair_ids": [
+        "T20"
+      ]
+    },
+    "cde_opportunity": {
+      "scope": "merchant",
+      "trigger_ids": [
+        "trg_022_cde_webinar_dentists"
+      ],
+      "pair_ids": [
+        "T06"
+      ]
+    },
+    "competitor_opened": {
+      "scope": "merchant",
+      "trigger_ids": [
+        "trg_023_competitor_opened_dentist",
+        "trg_056_competitor_opened_m_006_southindiancaf",
+        "trg_057_competitor_opened_m_044_vinod_pharmaci",
+        "trg_058_competitor_opened_m_044_vinod_pharmaci",
+        "trg_059_competitor_opened_m_017_dr_rajan_denti",
+        "trg_060_competitor_opened_m_041_akash_gym_hyde"
+      ],
+      "pair_ids": [
+        "T09",
+        "T10"
+      ]
+    },
+    "perf_spike": {
+      "scope": "merchant",
+      "trigger_ids": [
+        "trg_024_perf_spike_zen",
+        "trg_036_perf_spike_m_010_sunrisepharm_p",
+        "trg_037_perf_spike_m_023_sushma_salon_p",
+        "trg_038_perf_spike_m_028_karim_restaura",
+        "trg_039_perf_spike_m_017_dr_rajan_denti",
+        "trg_040_perf_spike_m_019_karim_salon_lu"
+      ],
+      "pair_ids": [
+        "T26",
+        "T27"
+      ]
+    },
+    "dormant_with_vera": {
+      "scope": "merchant",
+      "trigger_ids": [
+        "trg_025_dormancy_glamour",
+        "trg_046_dormant_with_vera_m_029_anand_restaura",
+        "trg_047_dormant_with_vera_m_047_anil_pharmacie",
+        "trg_048_dormant_with_vera_m_048_vinod_pharmaci",
+        "trg_049_dormant_with_vera_m_041_akash_gym_hyde",
+        "trg_050_dormant_with_vera_m_018_dr_asha_dentis"
+      ],
+      "pair_ids": [
+        "T16",
+        "T17"
+      ]
+    },
+    "customer_lapsed_soft": {
+      "scope": "customer",
+      "trigger_ids": [
+        "trg_071_customer_lapsed_soft_m_014_dr_asha_dentis",
+        "trg_072_customer_lapsed_soft_m_049_komal_pharmaci",
+        "trg_073_customer_lapsed_soft_m_015_dr_priya_denti",
+        "trg_074_customer_lapsed_soft_m_037_pooja_gym_bang",
+        "trg_075_customer_lapsed_soft_m_048_vinod_pharmaci"
+      ],
+      "pair_ids": [
+        "T14",
+        "T15"
+      ]
+    },
+    "appointment_tomorrow": {
+      "scope": "customer",
+      "trigger_ids": [
+        "trg_076_appointment_tomorrow_m_019_karim_salon_lu",
+        "trg_077_appointment_tomorrow_m_020_renu_salon_luc",
+        "trg_078_appointment_tomorrow_m_006_southindiancaf",
+        "trg_079_appointment_tomorrow_m_017_dr_rajan_denti",
+        "trg_080_appointment_tomorrow_m_024_geeta_salon_ba"
+      ],
+      "pair_ids": [
+        "T03",
+        "T04"
+      ]
+    }
+  },
+  "triggers": {
+    "trg_001_research_digest_dentists": {
+      "kind": "research_digest",
+      "scope": "merchant",
+      "placeholder": false,
+      "pair_id": null
+    },
+    "trg_002_compliance_dci_radiograph": {
+      "kind": "regulation_change",
+      "scope": "merchant",
+      "placeholder": false,
+      "pair_id": "T30"
+    },
+    "trg_003_recall_due_priya": {
+      "kind": "recall_due",
+      "scope": "customer",
+      "placeholder": false,
+      "pair_id": "T28"
+    },
+    "trg_004_perf_dip_bharat": {
+      "kind": "perf_dip",
+      "scope": "merchant",
+      "placeholder": false,
+      "pair_id": "T24"
+    },
+    "trg_005_renewal_due_bharat": {
+      "kind": "renewal_due",
+      "scope": "merchant",
+      "placeholder": false,
+      "pair_id": null
+    },
+    "trg_006_festival_diwali": {
+      "kind": "festival_upcoming",
+      "scope": "merchant",
+      "placeholder": false,
+      "pair_id": "T18"
+    },
+    "trg_007_bridal_followup_kavya": {
+      "kind": "wedding_package_followup",
+      "scope": "customer",
+      "placeholder": false,
+      "pair_id": null
+    },
+    "trg_008_curious_ask_studio11": {
+      "kind": "curious_ask_due",
+      "scope": "merchant",
+      "placeholder": false,
+      "pair_id": "T11"
+    },
+    "trg_009_winback_glamour": {
+      "kind": "winback_eligible",
+      "scope": "merchant",
+      "placeholder": false,
+      "pair_id": null
+    },
+    "trg_010_ipl_match_delhi": {
+      "kind": "ipl_match_today",
+      "scope": "merchant",
+      "placeholder": false,
+      "pair_id": "T21"
+    },
+    "trg_011_review_theme_late_delivery": {
+      "kind": "review_theme_emerged",
+      "scope": "merchant",
+      "placeholder": false,
+      "pair_id": null
+    },
+    "trg_012_milestone_mylari": {
+      "kind": "milestone_reached",
+      "scope": "merchant",
+      "placeholder": false,
+      "pair_id": "T22"
+    },
+    "trg_013_corporate_thali_planning": {
+      "kind": "active_planning_intent",
+      "scope": "merchant",
+      "placeholder": false,
+      "pair_id": "T01"
+    },
+    "trg_014_seasonal_acquisition_dip_powerhouse": {
+      "kind": "seasonal_perf_dip",
+      "scope": "merchant",
+      "placeholder": false,
+      "pair_id": null
+    },
+    "trg_015_winback_rashmi": {
+      "kind": "customer_lapsed_hard",
+      "scope": "customer",
+      "placeholder": false,
+      "pair_id": "T13"
+    },
+    "trg_016_kids_yoga_program_drafting": {
+      "kind": "active_planning_intent",
+      "scope": "merchant",
+      "placeholder": false,
+      "pair_id": "T02"
+    },
+    "trg_017_kids_yoga_trial_followup_karthik": {
+      "kind": "trial_followup",
+      "scope": "customer",
+      "placeholder": false,
+      "pair_id": null
+    },
+    "trg_018_supply_atorvastatin_recall": {
+      "kind": "supply_alert",
+      "scope": "merchant",
+      "placeholder": false,
+      "pair_id": null
+    },
+    "trg_019_chronic_refill_grandfather": {
+      "kind": "chronic_refill_due",
+      "scope": "customer",
+      "placeholder": false,
+      "pair_id": "T07"
+    },
+    "trg_020_summer_demand_shift": {
+      "kind": "category_seasonal",
+      "scope": "merchant",
+      "placeholder": false,
+      "pair_id": "T05"
+    },
+    "trg_021_unverified_gbp_sunrise": {
+      "kind": "gbp_unverified",
+      "scope": "merchant",
+      "placeholder": false,
+      "pair_id": "T20"
+    },
+    "trg_022_cde_webinar_dentists": {
+      "kind": "cde_opportunity",
+      "scope": "merchant",
+      "placeholder": false,
+      "pair_id": "T06"
+    },
+    "trg_023_competitor_opened_dentist": {
+      "kind": "competitor_opened",
+      "scope": "merchant",
+      "placeholder": false,
+      "pair_id": "T09"
+    },
+    "trg_024_perf_spike_zen": {
+      "kind": "perf_spike",
+      "scope": "merchant",
+      "placeholder": false,
+      "pair_id": "T26"
+    },
+    "trg_025_dormancy_glamour": {
+      "kind": "dormant_with_vera",
+      "scope": "merchant",
+      "placeholder": false,
+      "pair_id": "T16"
+    },
+    "trg_026_research_digest_m_017_dr_rajan_denti": {
+      "kind": "research_digest",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_027_research_digest_m_037_pooja_gym_bang": {
+      "kind": "research_digest",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_028_research_digest_m_019_karim_salon_lu": {
+      "kind": "research_digest",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_029_research_digest_m_050_bharti_pharmac": {
+      "kind": "research_digest",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_030_research_digest_m_002_bharat_dentist": {
+      "kind": "research_digest",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_031_perf_dip_m_023_sushma_salon_p": {
+      "kind": "perf_dip",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": "T25"
+    },
+    "trg_032_perf_dip_m_020_renu_salon_luc": {
+      "kind": "perf_dip",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_033_perf_dip_m_022_renu_salon_ahm": {
+      "kind": "perf_dip",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_034_perf_dip_m_047_anil_pharmacie": {
+      "kind": "perf_dip",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_035_perf_dip_m_041_akash_gym_hyde": {
+      "kind": "perf_dip",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_036_perf_spike_m_010_sunrisepharm_p": {
+      "kind": "perf_spike",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": "T27"
+    },
+    "trg_037_perf_spike_m_023_sushma_salon_p": {
+      "kind": "perf_spike",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_038_perf_spike_m_028_karim_restaura": {
+      "kind": "perf_spike",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_039_perf_spike_m_017_dr_rajan_denti": {
+      "kind": "perf_spike",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_040_perf_spike_m_019_karim_salon_lu": {
+      "kind": "perf_spike",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_041_milestone_reached_m_032_mukesh_restaur": {
+      "kind": "milestone_reached",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": "T23"
+    },
+    "trg_042_milestone_reached_m_030_sandeep_restau": {
+      "kind": "milestone_reached",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_043_milestone_reached_m_026_karim_salon_ah": {
+      "kind": "milestone_reached",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_044_milestone_reached_m_026_karim_salon_ah": {
+      "kind": "milestone_reached",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_045_milestone_reached_m_005_pizzajunction_": {
+      "kind": "milestone_reached",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_046_dormant_with_vera_m_029_anand_restaura": {
+      "kind": "dormant_with_vera",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": "T17"
+    },
+    "trg_047_dormant_with_vera_m_047_anil_pharmacie": {
+      "kind": "dormant_with_vera",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_048_dormant_with_vera_m_048_vinod_pharmaci": {
+      "kind": "dormant_with_vera",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_049_dormant_with_vera_m_041_akash_gym_hyde": {
+      "kind": "dormant_with_vera",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_050_dormant_with_vera_m_018_dr_asha_dentis": {
+      "kind": "dormant_with_vera",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_051_review_theme_emerged_m_020_renu_salon_luc": {
+      "kind": "review_theme_emerged",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_052_review_theme_emerged_m_035_manisha_gym_de": {
+      "kind": "review_theme_emerged",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_053_review_theme_emerged_m_025_salim_salon_mu": {
+      "kind": "review_theme_emerged",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_054_review_theme_emerged_m_045_vinod_pharmaci": {
+      "kind": "review_theme_emerged",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_055_review_theme_emerged_m_020_renu_salon_luc": {
+      "kind": "review_theme_emerged",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_056_competitor_opened_m_006_southindiancaf": {
+      "kind": "competitor_opened",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": "T10"
+    },
+    "trg_057_competitor_opened_m_044_vinod_pharmaci": {
+      "kind": "competitor_opened",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_058_competitor_opened_m_044_vinod_pharmaci": {
+      "kind": "competitor_opened",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_059_competitor_opened_m_017_dr_rajan_denti": {
+      "kind": "competitor_opened",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_060_competitor_opened_m_041_akash_gym_hyde": {
+      "kind": "competitor_opened",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_061_festival_upcoming_m_037_pooja_gym_bang": {
+      "kind": "festival_upcoming",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": "T19"
+    },
+    "trg_062_festival_upcoming_m_015_dr_priya_denti": {
+      "kind": "festival_upcoming",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_063_festival_upcoming_m_037_pooja_gym_bang": {
+      "kind": "festival_upcoming",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_064_festival_upcoming_m_010_sunrisepharm_p": {
+      "kind": "festival_upcoming",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_065_festival_upcoming_m_041_akash_gym_hyde": {
+      "kind": "festival_upcoming",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_066_recall_due_m_008_zenyoga_gym_ch": {
+      "kind": "recall_due",
+      "scope": "customer",
+      "placeholder": true,
+      "pair_id": "T29"
+    },
+    "trg_067_recall_due_m_004_glamour_salon_": {
+      "kind": "recall_due",
+      "scope": "customer",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_068_recall_due_m_050_bharti_pharmac": {
+      "kind": "recall_due",
+      "scope": "customer",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_069_recall_due_m_035_manisha_gym_de": {
+      "kind": "recall_due",
+      "scope": "customer",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_070_recall_due_m_045_vinod_pharmaci": {
+      "kind": "recall_due",
+      "scope": "customer",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_071_customer_lapsed_soft_m_014_dr_asha_dentis": {
+      "kind": "customer_lapsed_soft",
+      "scope": "customer",
+      "placeholder": true,
+      "pair_id": "T14"
+    },
+    "trg_072_customer_lapsed_soft_m_049_komal_pharmaci": {
+      "kind": "customer_lapsed_soft",
+      "scope": "customer",
+      "placeholder": true,
+      "pair_id": "T15"
+    },
+    "trg_073_customer_lapsed_soft_m_015_dr_priya_denti": {
+      "kind": "customer_lapsed_soft",
+      "scope": "customer",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_074_customer_lapsed_soft_m_037_pooja_gym_bang": {
+      "kind": "customer_lapsed_soft",
+      "scope": "customer",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_075_customer_lapsed_soft_m_048_vinod_pharmaci": {
+      "kind": "customer_lapsed_soft",
+      "scope": "customer",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_076_appointment_tomorrow_m_019_karim_salon_lu": {
+      "kind": "appointment_tomorrow",
+      "scope": "customer",
+      "placeholder": true,
+      "pair_id": "T03"
+    },
+    "trg_077_appointment_tomorrow_m_020_renu_salon_luc": {
+      "kind": "appointment_tomorrow",
+      "scope": "customer",
+      "placeholder": true,
+      "pair_id": "T04"
+    },
+    "trg_078_appointment_tomorrow_m_006_southindiancaf": {
+      "kind": "appointment_tomorrow",
+      "scope": "customer",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_079_appointment_tomorrow_m_017_dr_rajan_denti": {
+      "kind": "appointment_tomorrow",
+      "scope": "customer",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_080_appointment_tomorrow_m_024_geeta_salon_ba": {
+      "kind": "appointment_tomorrow",
+      "scope": "customer",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_081_chronic_refill_due_m_011_dr_sameer_dent": {
+      "kind": "chronic_refill_due",
+      "scope": "customer",
+      "placeholder": true,
+      "pair_id": "T08"
+    },
+    "trg_082_chronic_refill_due_m_036_roshni_gym_ahm": {
+      "kind": "chronic_refill_due",
+      "scope": "customer",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_083_chronic_refill_due_m_041_akash_gym_hyde": {
+      "kind": "chronic_refill_due",
+      "scope": "customer",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_084_chronic_refill_due_m_031_suresh_restaur": {
+      "kind": "chronic_refill_due",
+      "scope": "customer",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_085_chronic_refill_due_m_030_sandeep_restau": {
+      "kind": "chronic_refill_due",
+      "scope": "customer",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_086_trial_followup_m_038_pooja_gym_chan": {
+      "kind": "trial_followup",
+      "scope": "customer",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_087_trial_followup_m_050_bharti_pharmac": {
+      "kind": "trial_followup",
+      "scope": "customer",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_088_trial_followup_m_040_karan_gym_ahme": {
+      "kind": "trial_followup",
+      "scope": "customer",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_089_trial_followup_m_043_komal_pharmaci": {
+      "kind": "trial_followup",
+      "scope": "customer",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_090_trial_followup_m_038_pooja_gym_chan": {
+      "kind": "trial_followup",
+      "scope": "customer",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_091_renewal_due_m_048_vinod_pharmaci": {
+      "kind": "renewal_due",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_092_renewal_due_m_033_anand_restaura": {
+      "kind": "renewal_due",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_093_renewal_due_m_049_komal_pharmaci": {
+      "kind": "renewal_due",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_094_renewal_due_m_021_paras_salon_ch": {
+      "kind": "renewal_due",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_095_renewal_due_m_039_karan_gym_jaip": {
+      "kind": "renewal_due",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_096_curious_ask_due_m_006_southindiancaf": {
+      "kind": "curious_ask_due",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": "T12"
+    },
+    "trg_097_curious_ask_due_m_041_akash_gym_hyde": {
+      "kind": "curious_ask_due",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_098_curious_ask_due_m_039_karan_gym_jaip": {
+      "kind": "curious_ask_due",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_099_curious_ask_due_m_048_vinod_pharmaci": {
+      "kind": "curious_ask_due",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    },
+    "trg_100_curious_ask_due_m_021_paras_salon_ch": {
+      "kind": "curious_ask_due",
+      "scope": "merchant",
+      "placeholder": true,
+      "pair_id": null
+    }
+  },
+  "pairs": [
+    {
+      "test_id": "T01",
+      "trigger_id": "trg_013_corporate_thali_planning",
+      "merchant_id": "m_006_southindiancafe_restaurant_bangalore",
+      "customer_id": null,
+      "kind": "active_planning_intent",
+      "scope": "merchant",
+      "placeholder": false
+    },
+    {
+      "test_id": "T02",
+      "trigger_id": "trg_016_kids_yoga_program_drafting",
+      "merchant_id": "m_008_zenyoga_gym_chennai",
+      "customer_id": null,
+      "kind": "active_planning_intent",
+      "scope": "merchant",
+      "placeholder": false
+    },
+    {
+      "test_id": "T03",
+      "trigger_id": "trg_076_appointment_tomorrow_m_019_karim_salon_lu",
+      "merchant_id": "m_019_karim_salon_lucknow",
+      "customer_id": "c_075_aditya_for_m_019_karim_salon_lucknow",
+      "kind": "appointment_tomorrow",
+      "scope": "customer",
+      "placeholder": true
+    },
+    {
+      "test_id": "T04",
+      "trigger_id": "trg_077_appointment_tomorrow_m_020_renu_salon_luc",
+      "merchant_id": "m_020_renu_salon_lucknow",
+      "customer_id": "c_080_riya_for_m_020_renu_salon_lucknow",
+      "kind": "appointment_tomorrow",
+      "scope": "customer",
+      "placeholder": true
+    },
+    {
+      "test_id": "T05",
+      "trigger_id": "trg_020_summer_demand_shift",
+      "merchant_id": "m_009_apollo_pharmacy_jaipur",
+      "customer_id": null,
+      "kind": "category_seasonal",
+      "scope": "merchant",
+      "placeholder": false
+    },
+    {
+      "test_id": "T06",
+      "trigger_id": "trg_022_cde_webinar_dentists",
+      "merchant_id": "m_001_drmeera_dentist_delhi",
+      "customer_id": null,
+      "kind": "cde_opportunity",
+      "scope": "merchant",
+      "placeholder": false
+    },
+    {
+      "test_id": "T07",
+      "trigger_id": "trg_019_chronic_refill_grandfather",
+      "merchant_id": "m_009_apollo_pharmacy_jaipur",
+      "customer_id": "c_013_grandfather_for_m009",
+      "kind": "chronic_refill_due",
+      "scope": "customer",
+      "placeholder": false
+    },
+    {
+      "test_id": "T08",
+      "trigger_id": "trg_081_chronic_refill_due_m_011_dr_sameer_dent",
+      "merchant_id": "m_011_dr_sameer_dentist_bangalore",
+      "customer_id": "c_044_vivaan_for_m_011_dr_sameer_dentist_bangalore",
+      "kind": "chronic_refill_due",
+      "scope": "customer",
+      "placeholder": true
+    },
+    {
+      "test_id": "T09",
+      "trigger_id": "trg_023_competitor_opened_dentist",
+      "merchant_id": "m_001_drmeera_dentist_delhi",
+      "customer_id": null,
+      "kind": "competitor_opened",
+      "scope": "merchant",
+      "placeholder": false
+    },
+    {
+      "test_id": "T10",
+      "trigger_id": "trg_056_competitor_opened_m_006_southindiancaf",
+      "merchant_id": "m_006_southindiancafe_restaurant_bangalore",
+      "customer_id": null,
+      "kind": "competitor_opened",
+      "scope": "merchant",
+      "placeholder": true
+    },
+    {
+      "test_id": "T11",
+      "trigger_id": "trg_008_curious_ask_studio11",
+      "merchant_id": "m_003_studio11_salon_hyderabad",
+      "customer_id": null,
+      "kind": "curious_ask_due",
+      "scope": "merchant",
+      "placeholder": false
+    },
+    {
+      "test_id": "T12",
+      "trigger_id": "trg_096_curious_ask_due_m_006_southindiancaf",
+      "merchant_id": "m_006_southindiancafe_restaurant_bangalore",
+      "customer_id": null,
+      "kind": "curious_ask_due",
+      "scope": "merchant",
+      "placeholder": true
+    },
+    {
+      "test_id": "T13",
+      "trigger_id": "trg_015_winback_rashmi",
+      "merchant_id": "m_007_powerhouse_gym_bangalore",
+      "customer_id": "c_010_rashmi_for_m007",
+      "kind": "customer_lapsed_hard",
+      "scope": "customer",
+      "placeholder": false
+    },
+    {
+      "test_id": "T14",
+      "trigger_id": "trg_071_customer_lapsed_soft_m_014_dr_asha_dentis",
+      "merchant_id": "m_014_dr_asha_dentist_chandigarh",
+      "customer_id": "c_055_reyansh_for_m_014_dr_asha_dentist_chandigarh",
+      "kind": "customer_lapsed_soft",
+      "scope": "customer",
+      "placeholder": true
+    },
+    {
+      "test_id": "T15",
+      "trigger_id": "trg_072_customer_lapsed_soft_m_049_komal_pharmaci",
+      "merchant_id": "m_049_komal_pharmacie_lucknow",
+      "customer_id": "c_193_reyansh_for_m_049_komal_pharmacie_lucknow",
+      "kind": "customer_lapsed_soft",
+      "scope": "customer",
+      "placeholder": true
+    },
+    {
+      "test_id": "T16",
+      "trigger_id": "trg_025_dormancy_glamour",
+      "merchant_id": "m_004_glamour_salon_pune",
+      "customer_id": null,
+      "kind": "dormant_with_vera",
+      "scope": "merchant",
+      "placeholder": false
+    },
+    {
+      "test_id": "T17",
+      "trigger_id": "trg_046_dormant_with_vera_m_029_anand_restaura",
+      "merchant_id": "m_029_anand_restaurant_chandigarh",
+      "customer_id": null,
+      "kind": "dormant_with_vera",
+      "scope": "merchant",
+      "placeholder": true
+    },
+    {
+      "test_id": "T18",
+      "trigger_id": "trg_006_festival_diwali",
+      "merchant_id": "m_003_studio11_salon_hyderabad",
+      "customer_id": null,
+      "kind": "festival_upcoming",
+      "scope": "merchant",
+      "placeholder": false
+    },
+    {
+      "test_id": "T19",
+      "trigger_id": "trg_061_festival_upcoming_m_037_pooja_gym_bang",
+      "merchant_id": "m_037_pooja_gym_bangalore",
+      "customer_id": null,
+      "kind": "festival_upcoming",
+      "scope": "merchant",
+      "placeholder": true
+    },
+    {
+      "test_id": "T20",
+      "trigger_id": "trg_021_unverified_gbp_sunrise",
+      "merchant_id": "m_010_sunrisepharm_pharmacy_lucknow",
+      "customer_id": null,
+      "kind": "gbp_unverified",
+      "scope": "merchant",
+      "placeholder": false
+    },
+    {
+      "test_id": "T21",
+      "trigger_id": "trg_010_ipl_match_delhi",
+      "merchant_id": "m_005_pizzajunction_restaurant_delhi",
+      "customer_id": null,
+      "kind": "ipl_match_today",
+      "scope": "merchant",
+      "placeholder": false
+    },
+    {
+      "test_id": "T22",
+      "trigger_id": "trg_012_milestone_mylari",
+      "merchant_id": "m_006_southindiancafe_restaurant_bangalore",
+      "customer_id": null,
+      "kind": "milestone_reached",
+      "scope": "merchant",
+      "placeholder": false
+    },
+    {
+      "test_id": "T23",
+      "trigger_id": "trg_041_milestone_reached_m_032_mukesh_restaur",
+      "merchant_id": "m_032_mukesh_restaurant_pune",
+      "customer_id": null,
+      "kind": "milestone_reached",
+      "scope": "merchant",
+      "placeholder": true
+    },
+    {
+      "test_id": "T24",
+      "trigger_id": "trg_004_perf_dip_bharat",
+      "merchant_id": "m_002_bharat_dentist_mumbai",
+      "customer_id": null,
+      "kind": "perf_dip",
+      "scope": "merchant",
+      "placeholder": false
+    },
+    {
+      "test_id": "T25",
+      "trigger_id": "trg_031_perf_dip_m_023_sushma_salon_p",
+      "merchant_id": "m_023_sushma_salon_pune",
+      "customer_id": null,
+      "kind": "perf_dip",
+      "scope": "merchant",
+      "placeholder": true
+    },
+    {
+      "test_id": "T26",
+      "trigger_id": "trg_024_perf_spike_zen",
+      "merchant_id": "m_008_zenyoga_gym_chennai",
+      "customer_id": null,
+      "kind": "perf_spike",
+      "scope": "merchant",
+      "placeholder": false
+    },
+    {
+      "test_id": "T27",
+      "trigger_id": "trg_036_perf_spike_m_010_sunrisepharm_p",
+      "merchant_id": "m_010_sunrisepharm_pharmacy_lucknow",
+      "customer_id": null,
+      "kind": "perf_spike",
+      "scope": "merchant",
+      "placeholder": true
+    },
+    {
+      "test_id": "T28",
+      "trigger_id": "trg_003_recall_due_priya",
+      "merchant_id": "m_001_drmeera_dentist_delhi",
+      "customer_id": "c_001_priya_for_m001",
+      "kind": "recall_due",
+      "scope": "customer",
+      "placeholder": false
+    },
+    {
+      "test_id": "T29",
+      "trigger_id": "trg_066_recall_due_m_008_zenyoga_gym_ch",
+      "merchant_id": "m_008_zenyoga_gym_chennai",
+      "customer_id": "c_034_diya_for_m_008_zenyoga_gym_chennai",
+      "kind": "recall_due",
+      "scope": "customer",
+      "placeholder": true
+    },
+    {
+      "test_id": "T30",
+      "trigger_id": "trg_002_compliance_dci_radiograph",
+      "merchant_id": "m_001_drmeera_dentist_delhi",
+      "customer_id": null,
+      "kind": "regulation_change",
+      "scope": "merchant",
+      "placeholder": false
+    }
+  ]
+}

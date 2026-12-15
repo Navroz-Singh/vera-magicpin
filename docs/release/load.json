@@ -1,0 +1,117 @@
+{
+  "runtime": "native",
+  "python": "3.14.11",
+  "candidate": "7b3e4494bcc8192953b1fa1a29234dfa0d2a6b0af618a92daa229ff6e2104f97",
+  "passed": true,
+  "stream": {
+    "target_rps": 10,
+    "observed_rps": 9.99,
+    "calls": 100,
+    "payload_bytes": 500000,
+    "batches": [
+      20,
+      4
+    ],
+    "duplicates": 0
+  },
+  "window": {
+    "warmup": 255,
+    "digest_items": 25,
+    "metrics": 10,
+    "new_customers": 5,
+    "new_events": 15,
+    "recalls": 5,
+    "sends_by_tick": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      0
+    ],
+    "confirmed": 20,
+    "real_minutes": 0
+  },
+  "soak_completed": false,
+  "elapsed_s": 11.98,
+  "rss_kib": [
+    [
+      0.03,
+      50728
+    ],
+    [
+      10.29,
+      54576
+    ],
+    [
+      11.29,
+      54232
+    ],
+    [
+      11.98,
+      54232
+    ]
+  ],
+  "growth_kib": 3504,
+  "latency": {
+    "teardown": {
+      "p50_ms": 4.326,
+      "p95_ms": 26.961,
+      "p99_ms": 26.961,
+      "p100_ms": 26.961,
+      "n": 3
+    },
+    "healthz": {
+      "p50_ms": 6.145,
+      "p95_ms": 36.802,
+      "p99_ms": 41.039,
+      "p100_ms": 41.039,
+      "n": 21
+    },
+    "context": {
+      "p50_ms": 2.074,
+      "p95_ms": 4.179,
+      "p99_ms": 30.525,
+      "p100_ms": 76.324,
+      "n": 609
+    },
+    "tick": {
+      "p50_ms": 19.09,
+      "p95_ms": 40.364,
+      "p99_ms": 70.416,
+      "p100_ms": 70.416,
+      "n": 45
+    },
+    "reply": {
+      "p50_ms": 12.579,
+      "p95_ms": 29.256,
+      "p99_ms": 36.14,
+      "p100_ms": 36.14,
+      "n": 60
+    },
+    "metadata": {
+      "p50_ms": 11.493,
+      "p95_ms": 37.464,
+      "p99_ms": 37.464,
+      "p100_ms": 37.464,
+      "n": 10
+    }
+  },
+  "observations": {
+    "sends": 44,
+    "empty_ticks": 33,
+    "send": 60
+  },
+  "requests": 748,
+  "errors": 0,
+  "timeouts": 0,
+  "over_budget": 0,
+  "health_failures": 0,
+  "cold_restart": true
+}

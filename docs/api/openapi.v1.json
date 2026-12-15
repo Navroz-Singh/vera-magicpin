@@ -1,0 +1,1304 @@
+{
+  "components": {
+    "schemas": {
+      "Action": {
+        "additionalProperties": false,
+        "properties": {
+          "body": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Body",
+            "type": "string"
+          },
+          "conversation_id": {
+            "minLength": 1,
+            "pattern": "^\\S+$",
+            "title": "Conversation Id",
+            "type": "string"
+          },
+          "cta": {
+            "enum": [
+              "none",
+              "open_ended",
+              "binary_yes_no",
+              "binary_yes_stop",
+              "binary_confirm_cancel",
+              "multi_choice_slot"
+            ],
+            "title": "Cta",
+            "type": "string"
+          },
+          "customer_id": {
+            "anyOf": [
+              {
+                "minLength": 1,
+                "pattern": "^\\S+$",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Customer Id"
+          },
+          "merchant_id": {
+            "minLength": 1,
+            "pattern": "^\\S+$",
+            "title": "Merchant Id",
+            "type": "string"
+          },
+          "rationale": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Rationale",
+            "type": "string"
+          },
+          "send_as": {
+            "enum": [
+              "vera",
+              "merchant_on_behalf"
+            ],
+            "title": "Send As",
+            "type": "string"
+          },
+          "suppression_key": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Suppression Key",
+            "type": "string"
+          },
+          "template_name": {
+            "minLength": 1,
+            "pattern": "^\\S+$",
+            "title": "Template Name",
+            "type": "string"
+          },
+          "template_params": {
+            "items": {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            "title": "Template Params",
+            "type": "array"
+          },
+          "trigger_id": {
+            "minLength": 1,
+            "pattern": "^\\S+$",
+            "title": "Trigger Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "conversation_id",
+          "merchant_id",
+          "customer_id",
+          "send_as",
+          "trigger_id",
+          "template_name",
+          "template_params",
+          "body",
+          "cta",
+          "suppression_key",
+          "rationale"
+        ],
+        "title": "Action",
+        "type": "object"
+      },
+      "Category": {
+        "additionalProperties": {
+          "$ref": "#/components/schemas/JsonValue"
+        },
+        "properties": {
+          "slug": {
+            "minLength": 1,
+            "pattern": "^\\S+$",
+            "title": "Slug",
+            "type": "string"
+          },
+          "voice": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Voice"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          }
+        },
+        "required": [
+          "slug"
+        ],
+        "title": "Category",
+        "type": "object"
+      },
+      "CategoryPush": {
+        "additionalProperties": {
+          "$ref": "#/components/schemas/JsonValue"
+        },
+        "properties": {
+          "context_id": {
+            "minLength": 1,
+            "pattern": "^\\S+$",
+            "title": "Context Id",
+            "type": "string"
+          },
+          "delivered_at": {
+            "format": "date-time",
+            "title": "Delivered At",
+            "type": "string"
+          },
+          "payload": {
+            "$ref": "#/components/schemas/Category"
+          },
+          "scope": {
+            "const": "category",
+            "title": "Scope",
+            "type": "string"
+          },
+          "version": {
+            "exclusiveMinimum": 0,
+            "title": "Version",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "context_id",
+          "version",
+          "delivered_at",
+          "scope",
+          "payload"
+        ],
+        "title": "CategoryPush",
+        "type": "object"
+      },
+      "Counts": {
+        "additionalProperties": false,
+        "properties": {
+          "category": {
+            "minimum": 0,
+            "title": "Category",
+            "type": "integer"
+          },
+          "customer": {
+            "minimum": 0,
+            "title": "Customer",
+            "type": "integer"
+          },
+          "merchant": {
+            "minimum": 0,
+            "title": "Merchant",
+            "type": "integer"
+          },
+          "trigger": {
+            "minimum": 0,
+            "title": "Trigger",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "category",
+          "merchant",
+          "customer",
+          "trigger"
+        ],
+        "title": "Counts",
+        "type": "object"
+      },
+      "Customer": {
+        "additionalProperties": {
+          "$ref": "#/components/schemas/JsonValue"
+        },
+        "properties": {
+          "customer_id": {
+            "minLength": 1,
+            "pattern": "^\\S+$",
+            "title": "Customer Id",
+            "type": "string"
+          },
+          "merchant_id": {
+            "minLength": 1,
+            "pattern": "^\\S+$",
+            "title": "Merchant Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "customer_id",
+          "merchant_id"
+        ],
+        "title": "Customer",
+        "type": "object"
+      },
+      "CustomerPush": {
+        "additionalProperties": {
+          "$ref": "#/components/schemas/JsonValue"
+        },
+        "properties": {
+          "context_id": {
+            "minLength": 1,
+            "pattern": "^\\S+$",
+            "title": "Context Id",
+            "type": "string"
+          },
+          "delivered_at": {
+            "format": "date-time",
+            "title": "Delivered At",
+            "type": "string"
+          },
+          "payload": {
+            "$ref": "#/components/schemas/Customer"
+          },
+          "scope": {
+            "const": "customer",
+            "title": "Scope",
+            "type": "string"
+          },
+          "version": {
+            "exclusiveMinimum": 0,
+            "title": "Version",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "context_id",
+          "version",
+          "delivered_at",
+          "scope",
+          "payload"
+        ],
+        "title": "CustomerPush",
+        "type": "object"
+      },
+      "End": {
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "const": "end",
+            "title": "Action",
+            "type": "string"
+          },
+          "rationale": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Rationale",
+            "type": "string"
+          }
+        },
+        "required": [
+          "action",
+          "rationale"
+        ],
+        "title": "End",
+        "type": "object"
+      },
+      "JsonValue": {},
+      "Merchant": {
+        "additionalProperties": {
+          "$ref": "#/components/schemas/JsonValue"
+        },
+        "properties": {
+          "category_slug": {
+            "minLength": 1,
+            "pattern": "^\\S+$",
+            "title": "Category Slug",
+            "type": "string"
+          },
+          "merchant_id": {
+            "minLength": 1,
+            "pattern": "^\\S+$",
+            "title": "Merchant Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "merchant_id",
+          "category_slug"
+        ],
+        "title": "Merchant",
+        "type": "object"
+      },
+      "MerchantPush": {
+        "additionalProperties": {
+          "$ref": "#/components/schemas/JsonValue"
+        },
+        "properties": {
+          "context_id": {
+            "minLength": 1,
+            "pattern": "^\\S+$",
+            "title": "Context Id",
+            "type": "string"
+          },
+          "delivered_at": {
+            "format": "date-time",
+            "title": "Delivered At",
+            "type": "string"
+          },
+          "payload": {
+            "$ref": "#/components/schemas/Merchant"
+          },
+          "scope": {
+            "const": "merchant",
+            "title": "Scope",
+            "type": "string"
+          },
+          "version": {
+            "exclusiveMinimum": 0,
+            "title": "Version",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "context_id",
+          "version",
+          "delivered_at",
+          "scope",
+          "payload"
+        ],
+        "title": "MerchantPush",
+        "type": "object"
+      },
+      "Send": {
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "const": "send",
+            "title": "Action",
+            "type": "string"
+          },
+          "body": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Body",
+            "type": "string"
+          },
+          "cta": {
+            "enum": [
+              "none",
+              "open_ended",
+              "binary_yes_no",
+              "binary_yes_stop",
+              "binary_confirm_cancel",
+              "multi_choice_slot"
+            ],
+            "title": "Cta",
+            "type": "string"
+          },
+          "rationale": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Rationale",
+            "type": "string"
+          }
+        },
+        "required": [
+          "action",
+          "body",
+          "cta",
+          "rationale"
+        ],
+        "title": "Send",
+        "type": "object"
+      },
+      "Trigger": {
+        "additionalProperties": {
+          "$ref": "#/components/schemas/JsonValue"
+        },
+        "properties": {
+          "customer_id": {
+            "anyOf": [
+              {
+                "minLength": 1,
+                "pattern": "^\\S+$",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Customer Id"
+          },
+          "expires_at": {
+            "format": "date-time",
+            "title": "Expires At",
+            "type": "string"
+          },
+          "id": {
+            "minLength": 1,
+            "pattern": "^\\S+$",
+            "title": "Id",
+            "type": "string"
+          },
+          "kind": {
+            "minLength": 1,
+            "pattern": "^\\S+$",
+            "title": "Kind",
+            "type": "string"
+          },
+          "merchant_id": {
+            "anyOf": [
+              {
+                "minLength": 1,
+                "pattern": "^\\S+$",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Merchant Id"
+          },
+          "payload": {
+            "$ref": "#/components/schemas/TriggerDetails"
+          },
+          "scope": {
+            "enum": [
+              "merchant",
+              "customer"
+            ],
+            "title": "Scope",
+            "type": "string"
+          },
+          "source": {
+            "enum": [
+              "external",
+              "internal"
+            ],
+            "title": "Source",
+            "type": "string"
+          },
+          "suppression_key": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Suppression Key",
+            "type": "string"
+          },
+          "urgency": {
+            "maximum": 5,
+            "minimum": 1,
+            "title": "Urgency",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "id",
+          "scope",
+          "kind",
+          "source",
+          "payload",
+          "urgency",
+          "suppression_key",
+          "expires_at"
+        ],
+        "title": "Trigger",
+        "type": "object"
+      },
+      "TriggerDetails": {
+        "additionalProperties": {
+          "$ref": "#/components/schemas/JsonValue"
+        },
+        "properties": {
+          "alert_id": {
+            "anyOf": [
+              {
+                "minLength": 1,
+                "pattern": "^\\S+$",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Alert Id"
+          },
+          "customer_id": {
+            "anyOf": [
+              {
+                "minLength": 1,
+                "pattern": "^\\S+$",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Customer Id"
+          },
+          "digest_item_id": {
+            "anyOf": [
+              {
+                "minLength": 1,
+                "pattern": "^\\S+$",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Digest Item Id"
+          },
+          "merchant_id": {
+            "anyOf": [
+              {
+                "minLength": 1,
+                "pattern": "^\\S+$",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Merchant Id"
+          },
+          "top_item_id": {
+            "anyOf": [
+              {
+                "minLength": 1,
+                "pattern": "^\\S+$",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Top Item Id"
+          }
+        },
+        "title": "TriggerDetails",
+        "type": "object"
+      },
+      "TriggerPush": {
+        "additionalProperties": {
+          "$ref": "#/components/schemas/JsonValue"
+        },
+        "properties": {
+          "context_id": {
+            "minLength": 1,
+            "pattern": "^\\S+$",
+            "title": "Context Id",
+            "type": "string"
+          },
+          "delivered_at": {
+            "format": "date-time",
+            "title": "Delivered At",
+            "type": "string"
+          },
+          "payload": {
+            "$ref": "#/components/schemas/Trigger"
+          },
+          "scope": {
+            "const": "trigger",
+            "title": "Scope",
+            "type": "string"
+          },
+          "version": {
+            "exclusiveMinimum": 0,
+            "title": "Version",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "context_id",
+          "version",
+          "delivered_at",
+          "scope",
+          "payload"
+        ],
+        "title": "TriggerPush",
+        "type": "object"
+      },
+      "Voice": {
+        "additionalProperties": {
+          "$ref": "#/components/schemas/JsonValue"
+        },
+        "properties": {
+          "taboos": {
+            "anyOf": [
+              {
+                "items": {
+                  "minLength": 1,
+                  "pattern": "\\S",
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Taboos"
+          },
+          "tone": {
+            "anyOf": [
+              {
+                "minLength": 1,
+                "pattern": "\\S",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Tone"
+          },
+          "vocab_taboo": {
+            "anyOf": [
+              {
+                "items": {
+                  "minLength": 1,
+                  "pattern": "\\S",
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Vocab Taboo"
+          }
+        },
+        "title": "Voice",
+        "type": "object"
+      },
+      "Wait": {
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "const": "wait",
+            "title": "Action",
+            "type": "string"
+          },
+          "rationale": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Rationale",
+            "type": "string"
+          },
+          "wait_seconds": {
+            "exclusiveMinimum": 0,
+            "title": "Wait Seconds",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "action",
+          "wait_seconds",
+          "rationale"
+        ],
+        "title": "Wait",
+        "type": "object"
+      }
+    }
+  },
+  "info": {
+    "title": "Vera challenge HTTP contract",
+    "version": "1.0.0"
+  },
+  "openapi": "3.1.0",
+  "paths": {
+    "/v1/context": {
+      "post": {
+        "operationId": "context",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "discriminator": {
+                  "mapping": {
+                    "category": "#/components/schemas/CategoryPush",
+                    "customer": "#/components/schemas/CustomerPush",
+                    "merchant": "#/components/schemas/MerchantPush",
+                    "trigger": "#/components/schemas/TriggerPush"
+                  },
+                  "propertyName": "scope"
+                },
+                "oneOf": [
+                  {
+                    "$ref": "#/components/schemas/CategoryPush"
+                  },
+                  {
+                    "$ref": "#/components/schemas/MerchantPush"
+                  },
+                  {
+                    "$ref": "#/components/schemas/CustomerPush"
+                  },
+                  {
+                    "$ref": "#/components/schemas/TriggerPush"
+                  }
+                ]
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "accepted": {
+                      "const": true,
+                      "title": "Accepted",
+                      "type": "boolean"
+                    },
+                    "ack_id": {
+                      "minLength": 1,
+                      "pattern": "^\\S+$",
+                      "title": "Ack Id",
+                      "type": "string"
+                    },
+                    "stored_at": {
+                      "format": "date-time",
+                      "title": "Stored At",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "accepted",
+                    "ack_id",
+                    "stored_at"
+                  ],
+                  "title": "Accepted",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Success"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "accepted": {
+                      "const": false,
+                      "title": "Accepted",
+                      "type": "boolean"
+                    },
+                    "details": {
+                      "minLength": 1,
+                      "pattern": "\\S",
+                      "title": "Details",
+                      "type": "string"
+                    },
+                    "reason": {
+                      "minLength": 1,
+                      "pattern": "\\S",
+                      "title": "Reason",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "accepted",
+                    "reason",
+                    "details"
+                  ],
+                  "title": "BadRequest",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Malformed request"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "accepted": {
+                      "const": false,
+                      "title": "Accepted",
+                      "type": "boolean"
+                    },
+                    "current_version": {
+                      "exclusiveMinimum": 0,
+                      "title": "Current Version",
+                      "type": "integer"
+                    },
+                    "reason": {
+                      "const": "stale_version",
+                      "title": "Reason",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "accepted",
+                    "reason",
+                    "current_version"
+                  ],
+                  "title": "Conflict",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Equal or older version"
+          }
+        }
+      }
+    },
+    "/v1/healthz": {
+      "get": {
+        "operationId": "healthz",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "contexts_loaded": {
+                      "$ref": "#/components/schemas/Counts"
+                    },
+                    "status": {
+                      "const": "ok",
+                      "title": "Status",
+                      "type": "string"
+                    },
+                    "uptime_seconds": {
+                      "minimum": 0,
+                      "title": "Uptime Seconds",
+                      "type": "integer"
+                    }
+                  },
+                  "required": [
+                    "status",
+                    "uptime_seconds",
+                    "contexts_loaded"
+                  ],
+                  "title": "Health",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/v1/metadata": {
+      "get": {
+        "operationId": "metadata",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "approach": {
+                      "minLength": 1,
+                      "pattern": "\\S",
+                      "title": "Approach",
+                      "type": "string"
+                    },
+                    "contact_email": {
+                      "minLength": 1,
+                      "pattern": "\\S",
+                      "title": "Contact Email",
+                      "type": "string"
+                    },
+                    "model": {
+                      "minLength": 1,
+                      "pattern": "\\S",
+                      "title": "Model",
+                      "type": "string"
+                    },
+                    "submitted_at": {
+                      "format": "date-time",
+                      "title": "Submitted At",
+                      "type": "string"
+                    },
+                    "team_members": {
+                      "items": {
+                        "minLength": 1,
+                        "pattern": "\\S",
+                        "type": "string"
+                      },
+                      "minItems": 1,
+                      "title": "Team Members",
+                      "type": "array"
+                    },
+                    "team_name": {
+                      "minLength": 1,
+                      "pattern": "\\S",
+                      "title": "Team Name",
+                      "type": "string"
+                    },
+                    "version": {
+                      "minLength": 1,
+                      "pattern": "\\S",
+                      "title": "Version",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "team_name",
+                    "team_members",
+                    "model",
+                    "approach",
+                    "contact_email",
+                    "version",
+                    "submitted_at"
+                  ],
+                  "title": "Metadata",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/v1/reply": {
+      "post": {
+        "operationId": "reply",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "additionalProperties": {
+                  "$ref": "#/components/schemas/JsonValue"
+                },
+                "properties": {
+                  "conversation_id": {
+                    "minLength": 1,
+                    "pattern": "^\\S+$",
+                    "title": "Conversation Id",
+                    "type": "string"
+                  },
+                  "customer_id": {
+                    "anyOf": [
+                      {
+                        "minLength": 1,
+                        "pattern": "^\\S+$",
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "default": null,
+                    "title": "Customer Id"
+                  },
+                  "from_role": {
+                    "enum": [
+                      "merchant",
+                      "customer"
+                    ],
+                    "title": "From Role",
+                    "type": "string"
+                  },
+                  "merchant_id": {
+                    "anyOf": [
+                      {
+                        "minLength": 1,
+                        "pattern": "^\\S+$",
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "default": null,
+                    "title": "Merchant Id"
+                  },
+                  "message": {
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "title": "Message",
+                    "type": "string"
+                  },
+                  "received_at": {
+                    "format": "date-time",
+                    "title": "Received At",
+                    "type": "string"
+                  },
+                  "turn_number": {
+                    "exclusiveMinimum": 0,
+                    "title": "Turn Number",
+                    "type": "integer"
+                  }
+                },
+                "required": [
+                  "conversation_id",
+                  "from_role",
+                  "message",
+                  "received_at",
+                  "turn_number"
+                ],
+                "title": "ReplyRequest",
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "discriminator": {
+                    "mapping": {
+                      "end": "#/components/schemas/End",
+                      "send": "#/components/schemas/Send",
+                      "wait": "#/components/schemas/Wait"
+                    },
+                    "propertyName": "action"
+                  },
+                  "oneOf": [
+                    {
+                      "$ref": "#/components/schemas/Send"
+                    },
+                    {
+                      "$ref": "#/components/schemas/Wait"
+                    },
+                    {
+                      "$ref": "#/components/schemas/End"
+                    }
+                  ]
+                }
+              }
+            },
+            "description": "Success"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "accepted": {
+                      "const": false,
+                      "title": "Accepted",
+                      "type": "boolean"
+                    },
+                    "details": {
+                      "minLength": 1,
+                      "pattern": "\\S",
+                      "title": "Details",
+                      "type": "string"
+                    },
+                    "reason": {
+                      "minLength": 1,
+                      "pattern": "\\S",
+                      "title": "Reason",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "accepted",
+                    "reason",
+                    "details"
+                  ],
+                  "title": "BadRequest",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Malformed request"
+          }
+        }
+      }
+    },
+    "/v1/teardown": {
+      "post": {
+        "operationId": "teardown",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "additionalProperties": false,
+                "description": "Optional extension. Accept no body or an empty object.",
+                "properties": {},
+                "title": "TeardownRequest",
+                "type": "object"
+              }
+            }
+          },
+          "required": false
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "cleared": {
+                      "const": true,
+                      "title": "Cleared",
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "cleared"
+                  ],
+                  "title": "TeardownResponse",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Success"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "accepted": {
+                      "const": false,
+                      "title": "Accepted",
+                      "type": "boolean"
+                    },
+                    "details": {
+                      "minLength": 1,
+                      "pattern": "\\S",
+                      "title": "Details",
+                      "type": "string"
+                    },
+                    "reason": {
+                      "minLength": 1,
+                      "pattern": "\\S",
+                      "title": "Reason",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "accepted",
+                    "reason",
+                    "details"
+                  ],
+                  "title": "BadRequest",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Malformed request"
+          }
+        },
+        "x-optional": true
+      }
+    },
+    "/v1/tick": {
+      "post": {
+        "operationId": "tick",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "additionalProperties": {
+                  "$ref": "#/components/schemas/JsonValue"
+                },
+                "properties": {
+                  "available_triggers": {
+                    "items": {
+                      "minLength": 1,
+                      "pattern": "^\\S+$",
+                      "type": "string"
+                    },
+                    "title": "Available Triggers",
+                    "type": "array"
+                  },
+                  "now": {
+                    "format": "date-time",
+                    "title": "Now",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "now"
+                ],
+                "title": "TickRequest",
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "actions": {
+                      "items": {
+                        "$ref": "#/components/schemas/Action"
+                      },
+                      "maxItems": 20,
+                      "title": "Actions",
+                      "type": "array"
+                    }
+                  },
+                  "required": [
+                    "actions"
+                  ],
+                  "title": "TickResponse",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Success"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "accepted": {
+                      "const": false,
+                      "title": "Accepted",
+                      "type": "boolean"
+                    },
+                    "details": {
+                      "minLength": 1,
+                      "pattern": "\\S",
+                      "title": "Details",
+                      "type": "string"
+                    },
+                    "reason": {
+                      "minLength": 1,
+                      "pattern": "\\S",
+                      "title": "Reason",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "accepted",
+                    "reason",
+                    "details"
+                  ],
+                  "title": "BadRequest",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Malformed request"
+          }
+        }
+      }
+    }
+  }
+}

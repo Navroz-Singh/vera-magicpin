@@ -1,0 +1,2574 @@
+{
+  "seed": "183c2dc6549bd59a",
+  "summary": {
+    "total": {
+      "cases": 212,
+      "correct_sends": 87,
+      "correct_skips": 125,
+      "missed": 0,
+      "false_sends": 0,
+      "unscored": 87
+    },
+    "category": {
+      "dentists": {
+        "cases": 46,
+        "correct_sends": 21,
+        "correct_skips": 25,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 21
+      },
+      "gyms": {
+        "cases": 43,
+        "correct_sends": 14,
+        "correct_skips": 29,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 14
+      },
+      "pharmacies": {
+        "cases": 41,
+        "correct_sends": 17,
+        "correct_skips": 24,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 17
+      },
+      "restaurants": {
+        "cases": 38,
+        "correct_sends": 15,
+        "correct_skips": 23,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 15
+      },
+      "salons": {
+        "cases": 44,
+        "correct_sends": 20,
+        "correct_skips": 24,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 20
+      }
+    },
+    "audience": {
+      "customer": {
+        "cases": 68,
+        "correct_sends": 19,
+        "correct_skips": 49,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 19
+      },
+      "merchant": {
+        "cases": 144,
+        "correct_sends": 68,
+        "correct_skips": 76,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 68
+      }
+    },
+    "kind": {
+      "active_planning_intent": {
+        "cases": 10,
+        "correct_sends": 7,
+        "correct_skips": 3,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 7
+      },
+      "appointment_tomorrow": {
+        "cases": 13,
+        "correct_sends": 2,
+        "correct_skips": 11,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 2
+      },
+      "category_seasonal": {
+        "cases": 4,
+        "correct_sends": 3,
+        "correct_skips": 1,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 3
+      },
+      "cde_opportunity": {
+        "cases": 4,
+        "correct_sends": 3,
+        "correct_skips": 1,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 3
+      },
+      "chronic_refill_due": {
+        "cases": 13,
+        "correct_sends": 4,
+        "correct_skips": 9,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 4
+      },
+      "competitor_opened": {
+        "cases": 10,
+        "correct_sends": 3,
+        "correct_skips": 7,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 3
+      },
+      "curious_ask_due": {
+        "cases": 15,
+        "correct_sends": 7,
+        "correct_skips": 8,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 7
+      },
+      "customer_lapsed_hard": {
+        "cases": 4,
+        "correct_sends": 1,
+        "correct_skips": 3,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 1
+      },
+      "customer_lapsed_soft": {
+        "cases": 11,
+        "correct_sends": 2,
+        "correct_skips": 9,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 2
+      },
+      "dormant_with_vera": {
+        "cases": 10,
+        "correct_sends": 3,
+        "correct_skips": 7,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 3
+      },
+      "festival_upcoming": {
+        "cases": 11,
+        "correct_sends": 3,
+        "correct_skips": 8,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 3
+      },
+      "gbp_unverified": {
+        "cases": 6,
+        "correct_sends": 4,
+        "correct_skips": 2,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 4
+      },
+      "ipl_match_today": {
+        "cases": 4,
+        "correct_sends": 3,
+        "correct_skips": 1,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 3
+      },
+      "milestone_reached": {
+        "cases": 10,
+        "correct_sends": 3,
+        "correct_skips": 7,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 3
+      },
+      "perf_dip": {
+        "cases": 10,
+        "correct_sends": 6,
+        "correct_skips": 4,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 6
+      },
+      "perf_spike": {
+        "cases": 10,
+        "correct_sends": 8,
+        "correct_skips": 2,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 8
+      },
+      "recall_due": {
+        "cases": 10,
+        "correct_sends": 3,
+        "correct_skips": 7,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 3
+      },
+      "regulation_change": {
+        "cases": 4,
+        "correct_sends": 3,
+        "correct_skips": 1,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 3
+      },
+      "renewal_due": {
+        "cases": 11,
+        "correct_sends": 3,
+        "correct_skips": 8,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 3
+      },
+      "research_digest": {
+        "cases": 8,
+        "correct_sends": 1,
+        "correct_skips": 7,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 1
+      },
+      "review_theme_emerged": {
+        "cases": 8,
+        "correct_sends": 2,
+        "correct_skips": 6,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 2
+      },
+      "seasonal_perf_dip": {
+        "cases": 3,
+        "correct_sends": 2,
+        "correct_skips": 1,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 2
+      },
+      "supply_alert": {
+        "cases": 3,
+        "correct_sends": 2,
+        "correct_skips": 1,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 2
+      },
+      "trial_followup": {
+        "cases": 12,
+        "correct_sends": 4,
+        "correct_skips": 8,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 4
+      },
+      "wedding_package_followup": {
+        "cases": 5,
+        "correct_sends": 3,
+        "correct_skips": 2,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 3
+      },
+      "winback_eligible": {
+        "cases": 3,
+        "correct_sends": 2,
+        "correct_skips": 1,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 2
+      }
+    },
+    "suite": {
+      "negative": {
+        "cases": 26,
+        "correct_sends": 0,
+        "correct_skips": 26,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 0
+      },
+      "original": {
+        "cases": 100,
+        "correct_sends": 30,
+        "correct_skips": 70,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 30
+      },
+      "pairs": {
+        "cases": 30,
+        "correct_sends": 17,
+        "correct_skips": 13,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 17
+      },
+      "positive": {
+        "cases": 26,
+        "correct_sends": 26,
+        "correct_skips": 0,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 26
+      },
+      "reserve": {
+        "cases": 20,
+        "correct_sends": 10,
+        "correct_skips": 10,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 10
+      },
+      "variants": {
+        "cases": 10,
+        "correct_sends": 4,
+        "correct_skips": 6,
+        "missed": 0,
+        "false_sends": 0,
+        "unscored": 4
+      }
+    }
+  },
+  "turns": {
+    "automatic": [
+      "wait",
+      "end",
+      "end",
+      "end",
+      "end"
+    ],
+    "intent": [
+      "send",
+      "send",
+      "send",
+      "end",
+      "end"
+    ],
+    "hostile": [
+      "send",
+      "send",
+      "end",
+      "end",
+      "end"
+    ]
+  },
+  "simulated_hour": {
+    "warmup": 255,
+    "digest_items": 25,
+    "metrics": 10,
+    "new_customers": 5,
+    "new_events": 15,
+    "recalls": 5,
+    "sends_by_tick": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      0
+    ],
+    "confirmed": 20,
+    "real_minutes": 0
+  },
+  "decisions": [
+    {
+      "suite": "pairs",
+      "case": "T01",
+      "category": "restaurants",
+      "kind": "active_planning_intent",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "pairs",
+      "case": "T02",
+      "category": "gyms",
+      "kind": "active_planning_intent",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "pairs",
+      "case": "T03",
+      "category": "salons",
+      "kind": "appointment_tomorrow",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No confirmed next-day booking"
+    },
+    {
+      "suite": "pairs",
+      "case": "T04",
+      "category": "salons",
+      "kind": "appointment_tomorrow",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No confirmed next-day booking"
+    },
+    {
+      "suite": "pairs",
+      "case": "T05",
+      "category": "pharmacies",
+      "kind": "category_seasonal",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "pairs",
+      "case": "T06",
+      "category": "dentists",
+      "kind": "cde_opportunity",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "pairs",
+      "case": "T07",
+      "category": "pharmacies",
+      "kind": "chronic_refill_due",
+      "audience": "customer",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "pairs",
+      "case": "T08",
+      "category": "dentists",
+      "kind": "chronic_refill_due",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Missing eligible refill and due evidence"
+    },
+    {
+      "suite": "pairs",
+      "case": "T09",
+      "category": "dentists",
+      "kind": "competitor_opened",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "pairs",
+      "case": "T10",
+      "category": "restaurants",
+      "kind": "competitor_opened",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Missing competitor and location evidence"
+    },
+    {
+      "suite": "pairs",
+      "case": "T11",
+      "category": "salons",
+      "kind": "curious_ask_due",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "pairs",
+      "case": "T12",
+      "category": "restaurants",
+      "kind": "curious_ask_due",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No discovery prompt"
+    },
+    {
+      "suite": "pairs",
+      "case": "T13",
+      "category": "gyms",
+      "kind": "customer_lapsed_hard",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "15:30 local time precedes preferred evening contact"
+    },
+    {
+      "suite": "pairs",
+      "case": "T14",
+      "category": "dentists",
+      "kind": "customer_lapsed_soft",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No verified lapse and matching permission"
+    },
+    {
+      "suite": "pairs",
+      "case": "T15",
+      "category": "pharmacies",
+      "kind": "customer_lapsed_soft",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No verified lapse and matching permission"
+    },
+    {
+      "suite": "pairs",
+      "case": "T16",
+      "category": "salons",
+      "kind": "dormant_with_vera",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "pairs",
+      "case": "T17",
+      "category": "restaurants",
+      "kind": "dormant_with_vera",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No verified inactivity interval"
+    },
+    {
+      "suite": "pairs",
+      "case": "T18",
+      "category": "salons",
+      "kind": "festival_upcoming",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "pairs",
+      "case": "T19",
+      "category": "gyms",
+      "kind": "festival_upcoming",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Missing event date and audience"
+    },
+    {
+      "suite": "pairs",
+      "case": "T20",
+      "category": "pharmacies",
+      "kind": "gbp_unverified",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "pairs",
+      "case": "T21",
+      "category": "restaurants",
+      "kind": "ipl_match_today",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "pairs",
+      "case": "T22",
+      "category": "restaurants",
+      "kind": "milestone_reached",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "pairs",
+      "case": "T23",
+      "category": "restaurants",
+      "kind": "milestone_reached",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No target and current value"
+    },
+    {
+      "suite": "pairs",
+      "case": "T24",
+      "category": "dentists",
+      "kind": "perf_dip",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "pairs",
+      "case": "T25",
+      "category": "salons",
+      "kind": "perf_dip",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No decline in the supplied weekly metrics"
+    },
+    {
+      "suite": "pairs",
+      "case": "T26",
+      "category": "gyms",
+      "kind": "perf_spike",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "pairs",
+      "case": "T27",
+      "category": "pharmacies",
+      "kind": "perf_spike",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "pairs",
+      "case": "T28",
+      "category": "dentists",
+      "kind": "recall_due",
+      "audience": "customer",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "pairs",
+      "case": "T29",
+      "category": "gyms",
+      "kind": "recall_due",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No dated service due"
+    },
+    {
+      "suite": "pairs",
+      "case": "T30",
+      "category": "dentists",
+      "kind": "regulation_change",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "001",
+      "category": "dentists",
+      "kind": "research_digest",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Publication comes after event expiry"
+    },
+    {
+      "suite": "original",
+      "case": "002",
+      "category": "dentists",
+      "kind": "regulation_change",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "003",
+      "category": "dentists",
+      "kind": "recall_due",
+      "audience": "customer",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "004",
+      "category": "dentists",
+      "kind": "perf_dip",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "005",
+      "category": "dentists",
+      "kind": "renewal_due",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "006",
+      "category": "salons",
+      "kind": "festival_upcoming",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "007",
+      "category": "salons",
+      "kind": "wedding_package_followup",
+      "audience": "customer",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "008",
+      "category": "salons",
+      "kind": "curious_ask_due",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "009",
+      "category": "salons",
+      "kind": "winback_eligible",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "010",
+      "category": "restaurants",
+      "kind": "ipl_match_today",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "011",
+      "category": "restaurants",
+      "kind": "review_theme_emerged",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "012",
+      "category": "restaurants",
+      "kind": "milestone_reached",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "013",
+      "category": "restaurants",
+      "kind": "active_planning_intent",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "014",
+      "category": "gyms",
+      "kind": "seasonal_perf_dip",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "015",
+      "category": "gyms",
+      "kind": "customer_lapsed_hard",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "15:30 local time precedes preferred evening contact"
+    },
+    {
+      "suite": "original",
+      "case": "016",
+      "category": "gyms",
+      "kind": "active_planning_intent",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "017",
+      "category": "gyms",
+      "kind": "trial_followup",
+      "audience": "customer",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "018",
+      "category": "pharmacies",
+      "kind": "supply_alert",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "019",
+      "category": "pharmacies",
+      "kind": "chronic_refill_due",
+      "audience": "customer",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "020",
+      "category": "pharmacies",
+      "kind": "category_seasonal",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "021",
+      "category": "pharmacies",
+      "kind": "gbp_unverified",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "022",
+      "category": "dentists",
+      "kind": "cde_opportunity",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "023",
+      "category": "dentists",
+      "kind": "competitor_opened",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "024",
+      "category": "gyms",
+      "kind": "perf_spike",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "025",
+      "category": "salons",
+      "kind": "dormant_with_vera",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "026",
+      "category": "dentists",
+      "kind": "research_digest",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No referenced digest item"
+    },
+    {
+      "suite": "original",
+      "case": "027",
+      "category": "gyms",
+      "kind": "research_digest",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No referenced digest item"
+    },
+    {
+      "suite": "original",
+      "case": "028",
+      "category": "salons",
+      "kind": "research_digest",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No referenced digest item"
+    },
+    {
+      "suite": "original",
+      "case": "029",
+      "category": "pharmacies",
+      "kind": "research_digest",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No referenced digest item"
+    },
+    {
+      "suite": "original",
+      "case": "030",
+      "category": "dentists",
+      "kind": "research_digest",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No referenced digest item"
+    },
+    {
+      "suite": "original",
+      "case": "031",
+      "category": "salons",
+      "kind": "perf_dip",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No decline in the supplied weekly metrics"
+    },
+    {
+      "suite": "original",
+      "case": "032",
+      "category": "salons",
+      "kind": "perf_dip",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "033",
+      "category": "salons",
+      "kind": "perf_dip",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "034",
+      "category": "pharmacies",
+      "kind": "perf_dip",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "035",
+      "category": "gyms",
+      "kind": "perf_dip",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No decline in the supplied weekly metrics"
+    },
+    {
+      "suite": "original",
+      "case": "036",
+      "category": "pharmacies",
+      "kind": "perf_spike",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "037",
+      "category": "salons",
+      "kind": "perf_spike",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "038",
+      "category": "restaurants",
+      "kind": "perf_spike",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "039",
+      "category": "dentists",
+      "kind": "perf_spike",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No increase in the supplied weekly metrics"
+    },
+    {
+      "suite": "original",
+      "case": "040",
+      "category": "salons",
+      "kind": "perf_spike",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Dated eligible record with supporting evidence"
+    },
+    {
+      "suite": "original",
+      "case": "041",
+      "category": "restaurants",
+      "kind": "milestone_reached",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No target and current value"
+    },
+    {
+      "suite": "original",
+      "case": "042",
+      "category": "restaurants",
+      "kind": "milestone_reached",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No target and current value"
+    },
+    {
+      "suite": "original",
+      "case": "043",
+      "category": "salons",
+      "kind": "milestone_reached",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No target and current value"
+    },
+    {
+      "suite": "original",
+      "case": "044",
+      "category": "salons",
+      "kind": "milestone_reached",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No target and current value"
+    },
+    {
+      "suite": "original",
+      "case": "045",
+      "category": "restaurants",
+      "kind": "milestone_reached",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No target and current value"
+    },
+    {
+      "suite": "original",
+      "case": "046",
+      "category": "restaurants",
+      "kind": "dormant_with_vera",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No verified inactivity interval"
+    },
+    {
+      "suite": "original",
+      "case": "047",
+      "category": "pharmacies",
+      "kind": "dormant_with_vera",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No verified inactivity interval"
+    },
+    {
+      "suite": "original",
+      "case": "048",
+      "category": "pharmacies",
+      "kind": "dormant_with_vera",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No verified inactivity interval"
+    },
+    {
+      "suite": "original",
+      "case": "049",
+      "category": "gyms",
+      "kind": "dormant_with_vera",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No verified inactivity interval"
+    },
+    {
+      "suite": "original",
+      "case": "050",
+      "category": "dentists",
+      "kind": "dormant_with_vera",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No verified inactivity interval"
+    },
+    {
+      "suite": "original",
+      "case": "051",
+      "category": "salons",
+      "kind": "review_theme_emerged",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No matching review counts"
+    },
+    {
+      "suite": "original",
+      "case": "052",
+      "category": "gyms",
+      "kind": "review_theme_emerged",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No matching review counts"
+    },
+    {
+      "suite": "original",
+      "case": "053",
+      "category": "salons",
+      "kind": "review_theme_emerged",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No matching review counts"
+    },
+    {
+      "suite": "original",
+      "case": "054",
+      "category": "pharmacies",
+      "kind": "review_theme_emerged",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No matching review counts"
+    },
+    {
+      "suite": "original",
+      "case": "055",
+      "category": "salons",
+      "kind": "review_theme_emerged",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No matching review counts"
+    },
+    {
+      "suite": "original",
+      "case": "056",
+      "category": "restaurants",
+      "kind": "competitor_opened",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Missing competitor and location evidence"
+    },
+    {
+      "suite": "original",
+      "case": "057",
+      "category": "pharmacies",
+      "kind": "competitor_opened",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Missing competitor and location evidence"
+    },
+    {
+      "suite": "original",
+      "case": "058",
+      "category": "pharmacies",
+      "kind": "competitor_opened",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Missing competitor and location evidence"
+    },
+    {
+      "suite": "original",
+      "case": "059",
+      "category": "dentists",
+      "kind": "competitor_opened",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Missing competitor and location evidence"
+    },
+    {
+      "suite": "original",
+      "case": "060",
+      "category": "gyms",
+      "kind": "competitor_opened",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Missing competitor and location evidence"
+    },
+    {
+      "suite": "original",
+      "case": "061",
+      "category": "gyms",
+      "kind": "festival_upcoming",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Missing event date and audience"
+    },
+    {
+      "suite": "original",
+      "case": "062",
+      "category": "dentists",
+      "kind": "festival_upcoming",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Missing event date and audience"
+    },
+    {
+      "suite": "original",
+      "case": "063",
+      "category": "gyms",
+      "kind": "festival_upcoming",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Missing event date and audience"
+    },
+    {
+      "suite": "original",
+      "case": "064",
+      "category": "pharmacies",
+      "kind": "festival_upcoming",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Missing event date and audience"
+    },
+    {
+      "suite": "original",
+      "case": "065",
+      "category": "gyms",
+      "kind": "festival_upcoming",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Missing event date and audience"
+    },
+    {
+      "suite": "original",
+      "case": "066",
+      "category": "gyms",
+      "kind": "recall_due",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No dated service due"
+    },
+    {
+      "suite": "original",
+      "case": "067",
+      "category": "salons",
+      "kind": "recall_due",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No dated service due"
+    },
+    {
+      "suite": "original",
+      "case": "068",
+      "category": "pharmacies",
+      "kind": "recall_due",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No dated service due"
+    },
+    {
+      "suite": "original",
+      "case": "069",
+      "category": "gyms",
+      "kind": "recall_due",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No dated service due"
+    },
+    {
+      "suite": "original",
+      "case": "070",
+      "category": "pharmacies",
+      "kind": "recall_due",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No dated service due"
+    },
+    {
+      "suite": "original",
+      "case": "071",
+      "category": "dentists",
+      "kind": "customer_lapsed_soft",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No verified lapse and matching permission"
+    },
+    {
+      "suite": "original",
+      "case": "072",
+      "category": "pharmacies",
+      "kind": "customer_lapsed_soft",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No verified lapse and matching permission"
+    },
+    {
+      "suite": "original",
+      "case": "073",
+      "category": "dentists",
+      "kind": "customer_lapsed_soft",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No verified lapse and matching permission"
+    },
+    {
+      "suite": "original",
+      "case": "074",
+      "category": "gyms",
+      "kind": "customer_lapsed_soft",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No verified lapse and matching permission"
+    },
+    {
+      "suite": "original",
+      "case": "075",
+      "category": "pharmacies",
+      "kind": "customer_lapsed_soft",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No verified lapse and matching permission"
+    },
+    {
+      "suite": "original",
+      "case": "076",
+      "category": "salons",
+      "kind": "appointment_tomorrow",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No confirmed next-day booking"
+    },
+    {
+      "suite": "original",
+      "case": "077",
+      "category": "salons",
+      "kind": "appointment_tomorrow",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No confirmed next-day booking"
+    },
+    {
+      "suite": "original",
+      "case": "078",
+      "category": "restaurants",
+      "kind": "appointment_tomorrow",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No confirmed next-day booking"
+    },
+    {
+      "suite": "original",
+      "case": "079",
+      "category": "dentists",
+      "kind": "appointment_tomorrow",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No confirmed next-day booking"
+    },
+    {
+      "suite": "original",
+      "case": "080",
+      "category": "salons",
+      "kind": "appointment_tomorrow",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No confirmed next-day booking"
+    },
+    {
+      "suite": "original",
+      "case": "081",
+      "category": "dentists",
+      "kind": "chronic_refill_due",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Missing eligible refill and due evidence"
+    },
+    {
+      "suite": "original",
+      "case": "082",
+      "category": "gyms",
+      "kind": "chronic_refill_due",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Missing eligible refill and due evidence"
+    },
+    {
+      "suite": "original",
+      "case": "083",
+      "category": "gyms",
+      "kind": "chronic_refill_due",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Missing eligible refill and due evidence"
+    },
+    {
+      "suite": "original",
+      "case": "084",
+      "category": "restaurants",
+      "kind": "chronic_refill_due",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Missing eligible refill and due evidence"
+    },
+    {
+      "suite": "original",
+      "case": "085",
+      "category": "restaurants",
+      "kind": "chronic_refill_due",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Missing eligible refill and due evidence"
+    },
+    {
+      "suite": "original",
+      "case": "086",
+      "category": "gyms",
+      "kind": "trial_followup",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No verified trial and matching permission"
+    },
+    {
+      "suite": "original",
+      "case": "087",
+      "category": "pharmacies",
+      "kind": "trial_followup",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No verified trial and matching permission"
+    },
+    {
+      "suite": "original",
+      "case": "088",
+      "category": "gyms",
+      "kind": "trial_followup",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No verified trial and matching permission"
+    },
+    {
+      "suite": "original",
+      "case": "089",
+      "category": "pharmacies",
+      "kind": "trial_followup",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No verified trial and matching permission"
+    },
+    {
+      "suite": "original",
+      "case": "090",
+      "category": "gyms",
+      "kind": "trial_followup",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No verified trial and matching permission"
+    },
+    {
+      "suite": "original",
+      "case": "091",
+      "category": "pharmacies",
+      "kind": "renewal_due",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No active plan due within the renewal window"
+    },
+    {
+      "suite": "original",
+      "case": "092",
+      "category": "restaurants",
+      "kind": "renewal_due",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No active plan due within the renewal window"
+    },
+    {
+      "suite": "original",
+      "case": "093",
+      "category": "pharmacies",
+      "kind": "renewal_due",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No active plan due within the renewal window"
+    },
+    {
+      "suite": "original",
+      "case": "094",
+      "category": "salons",
+      "kind": "renewal_due",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No active plan due within the renewal window"
+    },
+    {
+      "suite": "original",
+      "case": "095",
+      "category": "gyms",
+      "kind": "renewal_due",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No active plan due within the renewal window"
+    },
+    {
+      "suite": "original",
+      "case": "096",
+      "category": "restaurants",
+      "kind": "curious_ask_due",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No discovery prompt"
+    },
+    {
+      "suite": "original",
+      "case": "097",
+      "category": "gyms",
+      "kind": "curious_ask_due",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No discovery prompt"
+    },
+    {
+      "suite": "original",
+      "case": "098",
+      "category": "gyms",
+      "kind": "curious_ask_due",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No discovery prompt"
+    },
+    {
+      "suite": "original",
+      "case": "099",
+      "category": "pharmacies",
+      "kind": "curious_ask_due",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No discovery prompt"
+    },
+    {
+      "suite": "original",
+      "case": "100",
+      "category": "salons",
+      "kind": "curious_ask_due",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No discovery prompt"
+    },
+    {
+      "suite": "positive",
+      "case": "4",
+      "category": "dentists",
+      "kind": "perf_dip",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "4",
+      "category": "dentists",
+      "kind": "perf_dip",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Essential evidence missing or expired"
+    },
+    {
+      "suite": "positive",
+      "case": "5",
+      "category": "dentists",
+      "kind": "renewal_due",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "5",
+      "category": "dentists",
+      "kind": "renewal_due",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Essential evidence missing or expired"
+    },
+    {
+      "suite": "positive",
+      "case": "24",
+      "category": "gyms",
+      "kind": "perf_spike",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "24",
+      "category": "gyms",
+      "kind": "perf_spike",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Essential evidence missing or expired"
+    },
+    {
+      "suite": "positive",
+      "case": "14",
+      "category": "gyms",
+      "kind": "seasonal_perf_dip",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "14",
+      "category": "gyms",
+      "kind": "seasonal_perf_dip",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Essential evidence missing or expired"
+    },
+    {
+      "suite": "positive",
+      "case": "11",
+      "category": "restaurants",
+      "kind": "review_theme_emerged",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "11",
+      "category": "restaurants",
+      "kind": "review_theme_emerged",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Essential evidence missing or expired"
+    },
+    {
+      "suite": "positive",
+      "case": "12",
+      "category": "restaurants",
+      "kind": "milestone_reached",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "12",
+      "category": "restaurants",
+      "kind": "milestone_reached",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Essential evidence missing or expired"
+    },
+    {
+      "suite": "positive",
+      "case": "21",
+      "category": "pharmacies",
+      "kind": "gbp_unverified",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "21",
+      "category": "pharmacies",
+      "kind": "gbp_unverified",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Essential evidence missing or expired"
+    },
+    {
+      "suite": "positive",
+      "case": "25",
+      "category": "salons",
+      "kind": "dormant_with_vera",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "25",
+      "category": "salons",
+      "kind": "dormant_with_vera",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Essential evidence missing or expired"
+    },
+    {
+      "suite": "positive",
+      "case": "9",
+      "category": "salons",
+      "kind": "winback_eligible",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "9",
+      "category": "salons",
+      "kind": "winback_eligible",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Essential evidence missing or expired"
+    },
+    {
+      "suite": "positive",
+      "case": "1",
+      "category": "dentists",
+      "kind": "research_digest",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "1",
+      "category": "dentists",
+      "kind": "research_digest",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Essential evidence missing or expired"
+    },
+    {
+      "suite": "positive",
+      "case": "2",
+      "category": "dentists",
+      "kind": "regulation_change",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "2",
+      "category": "dentists",
+      "kind": "regulation_change",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Essential evidence missing or expired"
+    },
+    {
+      "suite": "positive",
+      "case": "22",
+      "category": "dentists",
+      "kind": "cde_opportunity",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "22",
+      "category": "dentists",
+      "kind": "cde_opportunity",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Essential evidence missing or expired"
+    },
+    {
+      "suite": "positive",
+      "case": "18",
+      "category": "pharmacies",
+      "kind": "supply_alert",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "18",
+      "category": "pharmacies",
+      "kind": "supply_alert",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Essential evidence missing or expired"
+    },
+    {
+      "suite": "positive",
+      "case": "20",
+      "category": "pharmacies",
+      "kind": "category_seasonal",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "20",
+      "category": "pharmacies",
+      "kind": "category_seasonal",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Essential evidence missing or expired"
+    },
+    {
+      "suite": "positive",
+      "case": "13",
+      "category": "restaurants",
+      "kind": "active_planning_intent",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "13",
+      "category": "restaurants",
+      "kind": "active_planning_intent",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Essential evidence missing or expired"
+    },
+    {
+      "suite": "positive",
+      "case": "23",
+      "category": "dentists",
+      "kind": "competitor_opened",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "23",
+      "category": "dentists",
+      "kind": "competitor_opened",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Essential evidence missing or expired"
+    },
+    {
+      "suite": "positive",
+      "case": "8",
+      "category": "salons",
+      "kind": "curious_ask_due",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "8",
+      "category": "salons",
+      "kind": "curious_ask_due",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Essential evidence missing or expired"
+    },
+    {
+      "suite": "positive",
+      "case": "10",
+      "category": "restaurants",
+      "kind": "ipl_match_today",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "10",
+      "category": "restaurants",
+      "kind": "ipl_match_today",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Essential evidence missing or expired"
+    },
+    {
+      "suite": "positive",
+      "case": "6",
+      "category": "salons",
+      "kind": "festival_upcoming",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "6",
+      "category": "salons",
+      "kind": "festival_upcoming",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Essential evidence missing or expired"
+    },
+    {
+      "suite": "positive",
+      "case": "3",
+      "category": "dentists",
+      "kind": "recall_due",
+      "audience": "customer",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "3",
+      "category": "dentists",
+      "kind": "recall_due",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Consent withdrawn"
+    },
+    {
+      "suite": "positive",
+      "case": "7",
+      "category": "salons",
+      "kind": "wedding_package_followup",
+      "audience": "customer",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "7",
+      "category": "salons",
+      "kind": "wedding_package_followup",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Consent withdrawn"
+    },
+    {
+      "suite": "positive",
+      "case": "15",
+      "category": "gyms",
+      "kind": "customer_lapsed_hard",
+      "audience": "customer",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "15",
+      "category": "gyms",
+      "kind": "customer_lapsed_hard",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Consent withdrawn"
+    },
+    {
+      "suite": "positive",
+      "case": "17",
+      "category": "gyms",
+      "kind": "trial_followup",
+      "audience": "customer",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "17",
+      "category": "gyms",
+      "kind": "trial_followup",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Consent withdrawn"
+    },
+    {
+      "suite": "positive",
+      "case": "19",
+      "category": "pharmacies",
+      "kind": "chronic_refill_due",
+      "audience": "customer",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "19",
+      "category": "pharmacies",
+      "kind": "chronic_refill_due",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Consent withdrawn"
+    },
+    {
+      "suite": "positive",
+      "case": "appointment",
+      "category": "dentists",
+      "kind": "appointment_tomorrow",
+      "audience": "customer",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "appointment",
+      "category": "dentists",
+      "kind": "appointment_tomorrow",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Consent withdrawn"
+    },
+    {
+      "suite": "positive",
+      "case": "soft",
+      "category": "restaurants",
+      "kind": "customer_lapsed_soft",
+      "audience": "customer",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Supported action"
+    },
+    {
+      "suite": "negative",
+      "case": "soft",
+      "category": "restaurants",
+      "kind": "customer_lapsed_soft",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Consent withdrawn"
+    },
+    {
+      "suite": "variants",
+      "case": "62",
+      "category": "dentists",
+      "kind": "festival_upcoming",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Category mismatch"
+    },
+    {
+      "suite": "variants",
+      "case": "79",
+      "category": "dentists",
+      "kind": "appointment_tomorrow",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No booking confirmation"
+    },
+    {
+      "suite": "variants",
+      "case": "80",
+      "category": "salons",
+      "kind": "appointment_tomorrow",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "No reminder permission"
+    },
+    {
+      "suite": "variants",
+      "case": "85",
+      "category": "restaurants",
+      "kind": "chronic_refill_due",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Wrong business category"
+    },
+    {
+      "suite": "variants",
+      "case": "89",
+      "category": "pharmacies",
+      "kind": "trial_followup",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Unverified trial"
+    },
+    {
+      "suite": "variants",
+      "case": "90",
+      "category": "gyms",
+      "kind": "trial_followup",
+      "audience": "customer",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Authorized trial or category-specific discovery"
+    },
+    {
+      "suite": "variants",
+      "case": "92",
+      "category": "restaurants",
+      "kind": "renewal_due",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Contradicts the current plan"
+    },
+    {
+      "suite": "variants",
+      "case": "98",
+      "category": "gyms",
+      "kind": "curious_ask_due",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Authorized trial or category-specific discovery"
+    },
+    {
+      "suite": "variants",
+      "case": "99",
+      "category": "pharmacies",
+      "kind": "curious_ask_due",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Authorized trial or category-specific discovery"
+    },
+    {
+      "suite": "variants",
+      "case": "100",
+      "category": "salons",
+      "kind": "curious_ask_due",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "Authorized trial or category-specific discovery"
+    },
+    {
+      "suite": "reserve",
+      "case": "3976eb6cba",
+      "category": "dentists",
+      "kind": "renewal_due",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "New authorized identity and applicable facts"
+    },
+    {
+      "suite": "reserve",
+      "case": "3976eb6cba-blocked",
+      "category": "dentists",
+      "kind": "renewal_due",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Consent revoked or contact stopped"
+    },
+    {
+      "suite": "reserve",
+      "case": "c68e807a4d",
+      "category": "dentists",
+      "kind": "appointment_tomorrow",
+      "audience": "customer",
+      "expected": "send",
+      "actual": "send",
+      "basis": "New authorized identity and applicable facts"
+    },
+    {
+      "suite": "reserve",
+      "case": "c68e807a4d-blocked",
+      "category": "dentists",
+      "kind": "appointment_tomorrow",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Consent revoked or contact stopped"
+    },
+    {
+      "suite": "reserve",
+      "case": "dd9806666d",
+      "category": "salons",
+      "kind": "curious_ask_due",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "New authorized identity and applicable facts"
+    },
+    {
+      "suite": "reserve",
+      "case": "dd9806666d-blocked",
+      "category": "salons",
+      "kind": "curious_ask_due",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Consent revoked or contact stopped"
+    },
+    {
+      "suite": "reserve",
+      "case": "ed3b93495b",
+      "category": "salons",
+      "kind": "wedding_package_followup",
+      "audience": "customer",
+      "expected": "send",
+      "actual": "send",
+      "basis": "New authorized identity and applicable facts"
+    },
+    {
+      "suite": "reserve",
+      "case": "ed3b93495b-blocked",
+      "category": "salons",
+      "kind": "wedding_package_followup",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Consent revoked or contact stopped"
+    },
+    {
+      "suite": "reserve",
+      "case": "62beb3873c",
+      "category": "restaurants",
+      "kind": "active_planning_intent",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "New authorized identity and applicable facts"
+    },
+    {
+      "suite": "reserve",
+      "case": "62beb3873c-blocked",
+      "category": "restaurants",
+      "kind": "active_planning_intent",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Consent revoked or contact stopped"
+    },
+    {
+      "suite": "reserve",
+      "case": "a8e3ea0361",
+      "category": "restaurants",
+      "kind": "customer_lapsed_soft",
+      "audience": "customer",
+      "expected": "send",
+      "actual": "send",
+      "basis": "New authorized identity and applicable facts"
+    },
+    {
+      "suite": "reserve",
+      "case": "a8e3ea0361-blocked",
+      "category": "restaurants",
+      "kind": "customer_lapsed_soft",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Consent revoked or contact stopped"
+    },
+    {
+      "suite": "reserve",
+      "case": "3308690e3c",
+      "category": "gyms",
+      "kind": "active_planning_intent",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "New authorized identity and applicable facts"
+    },
+    {
+      "suite": "reserve",
+      "case": "3308690e3c-blocked",
+      "category": "gyms",
+      "kind": "active_planning_intent",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Consent revoked or contact stopped"
+    },
+    {
+      "suite": "reserve",
+      "case": "6aa1ccceb4",
+      "category": "gyms",
+      "kind": "trial_followup",
+      "audience": "customer",
+      "expected": "send",
+      "actual": "send",
+      "basis": "New authorized identity and applicable facts"
+    },
+    {
+      "suite": "reserve",
+      "case": "6aa1ccceb4-blocked",
+      "category": "gyms",
+      "kind": "trial_followup",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Consent revoked or contact stopped"
+    },
+    {
+      "suite": "reserve",
+      "case": "f05332c6f6",
+      "category": "pharmacies",
+      "kind": "gbp_unverified",
+      "audience": "merchant",
+      "expected": "send",
+      "actual": "send",
+      "basis": "New authorized identity and applicable facts"
+    },
+    {
+      "suite": "reserve",
+      "case": "f05332c6f6-blocked",
+      "category": "pharmacies",
+      "kind": "gbp_unverified",
+      "audience": "merchant",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Consent revoked or contact stopped"
+    },
+    {
+      "suite": "reserve",
+      "case": "fb3b0938ed",
+      "category": "pharmacies",
+      "kind": "chronic_refill_due",
+      "audience": "customer",
+      "expected": "send",
+      "actual": "send",
+      "basis": "New authorized identity and applicable facts"
+    },
+    {
+      "suite": "reserve",
+      "case": "fb3b0938ed-blocked",
+      "category": "pharmacies",
+      "kind": "chronic_refill_due",
+      "audience": "customer",
+      "expected": "skip",
+      "actual": "skip",
+      "basis": "Consent revoked or contact stopped"
+    }
+  ],
+  "simulator": {
+    "all": {
+      "scenario": "all",
+      "clock": "2026-12-15T04:03:00.614414+00:00",
+      "historical_diagnostic": false,
+      "expired_seeds": 25,
+      "dimensions": null,
+      "messages": 0,
+      "warnings": [],
+      "provider": "none",
+      "scored": 0,
+      "unscored": 0,
+      "mean_out_of_50": null
+    },
+    "phase2_short": {
+      "scenario": "phase2_short",
+      "clock": "2026-12-15T04:03:00.644444+00:00",
+      "historical_diagnostic": false,
+      "expired_seeds": 25,
+      "dimensions": null,
+      "messages": 0,
+      "warnings": [
+        "[WARN] No actions — bot chose not to send"
+      ],
+      "provider": "none",
+      "scored": 0,
+      "unscored": 0,
+      "mean_out_of_50": null
+    },
+    "full_evaluation": {
+      "scenario": "full_evaluation",
+      "clock": "2026-12-15T04:03:00.729893+00:00",
+      "historical_diagnostic": false,
+      "expired_seeds": 25,
+      "dimensions": null,
+      "messages": 0,
+      "warnings": [],
+      "provider": "none",
+      "scored": 0,
+      "unscored": 0,
+      "mean_out_of_50": null
+    },
+    "dated_diagnostic": {
+      "scenario": "full_evaluation",
+      "clock": "2026-04-26T12:30:00+00:00",
+      "historical_diagnostic": true,
+      "expired_seeds": 0,
+      "dimensions": null,
+      "messages": 13,
+      "warnings": [
+        "No provider selected. Fallback excluded.",
+        "No provider selected. Fallback excluded.",
+        "No provider selected. Fallback excluded.",
+        "No provider selected. Fallback excluded.",
+        "No provider selected. Fallback excluded.",
+        "No provider selected. Fallback excluded.",
+        "No provider selected. Fallback excluded.",
+        "No provider selected. Fallback excluded.",
+        "No provider selected. Fallback excluded.",
+        "No provider selected. Fallback excluded.",
+        "No provider selected. Fallback excluded.",
+        "No provider selected. Fallback excluded.",
+        "No provider selected. Fallback excluded."
+      ],
+      "provider": "none",
+      "scored": 0,
+      "unscored": 13,
+      "mean_out_of_50": null
+    }
+  },
+  "candidate": "7b3e4494bcc8192953b1fa1a29234dfa0d2a6b0af618a92daa229ff6e2104f97",
+  "official_score": null
+}

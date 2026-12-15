@@ -1,0 +1,9 @@
+{
+  "release": "7b3e4494bcc8192953b1fa1a29234dfa0d2a6b0af618a92daa229ff6e2104f97",
+  "checked_utc": "2026-12-15T04:04:14.158518+00:00",
+  "empty": true,
+  "flows": 2,
+  "delay_seconds": 60,
+  "submitted": false,
+  "environment": "Loopback HTTPS with a temporary local certificate, native release and runtime dependencies only"
+}

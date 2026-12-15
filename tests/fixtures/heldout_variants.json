@@ -1,0 +1,121 @@
+{
+  "trg_062_festival_upcoming_m_015_dr_priya_denti": {
+    "trigger": {
+      "payload": {
+        "festival": "Local spring fair",
+        "date": "2026-04-30",
+        "days_until": 4,
+        "category_relevance": [
+          "salons"
+        ]
+      }
+    }
+  },
+  "trg_079_appointment_tomorrow_m_017_dr_rajan_denti": {
+    "trigger": {
+      "payload": {
+        "appointment_iso": "2026-04-27T18:00:00+05:30",
+        "service": "cleaning"
+      }
+    },
+    "customer": {
+      "consent": {
+        "opted_in_at": "2026-04-22",
+        "scope": [
+          "appointment_reminders"
+        ]
+      },
+      "preferences": {
+        "channel": "whatsapp",
+        "reminder_opt_in": true
+      },
+      "state": "active"
+    }
+  },
+  "trg_080_appointment_tomorrow_m_024_geeta_salon_ba": {
+    "trigger": {
+      "payload": {
+        "appointment_iso": "2026-04-27T12:00:00+05:30",
+        "service": "haircut"
+      }
+    }
+  },
+  "trg_085_chronic_refill_due_m_030_sandeep_restau": {
+    "trigger": {
+      "payload": {
+        "stock_runs_out_iso": "2026-04-28T12:00:00+05:30"
+      }
+    }
+  },
+  "trg_089_trial_followup_m_043_komal_pharmaci": {
+    "trigger": {
+      "payload": {
+        "trial_date": "2026-04-21"
+      }
+    }
+  },
+  "trg_090_trial_followup_m_038_pooja_gym_chan": {
+    "trigger": {
+      "payload": {
+        "trial_date": "2026-04-22",
+        "next_session_options": [
+          {
+            "iso": "2026-04-28T18:00:00+05:30",
+            "label": "28 April, 6pm"
+          }
+        ]
+      }
+    },
+    "customer": {
+      "consent": {
+        "opted_in_at": "2026-04-22",
+        "scope": [
+          "trial_followup"
+        ]
+      },
+      "preferences": {
+        "channel": "whatsapp",
+        "reminder_opt_in": true
+      },
+      "state": "new",
+      "relationship": {
+        "first_visit": "2026-04-22",
+        "last_visit": "2026-04-22",
+        "visits_total": 1,
+        "services_received": [
+          "trial_class"
+        ]
+      }
+    }
+  },
+  "trg_092_renewal_due_m_033_anand_restaura": {
+    "trigger": {
+      "payload": {
+        "plan": "Pro",
+        "days_remaining": 2,
+        "renewal_amount": 3899
+      }
+    }
+  },
+  "trg_098_curious_ask_due_m_039_karan_gym_jaip": {
+    "trigger": {
+      "payload": {
+        "ask_template": "what_class_in_demand_this_week"
+      }
+    }
+  },
+  "trg_099_curious_ask_due_m_048_vinod_pharmaci": {
+    "trigger": {
+      "payload": {
+        "ask_template": "what_service_in_demand_this_week"
+      }
+    }
+  },
+  "trg_100_curious_ask_due_m_021_paras_salon_ch": {
+    "trigger": {
+      "payload": {
+        "ask_template": "what_service_in_demand_this_week"
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+[project]
+name = "magicpin-vera"
+version = "0.12.0"
+requires-python = ">=3.14,<3.15"
+description = "Vera challenge workspace. Dependency source of truth is requirements.in."
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--strict-config --strict-markers"
+pythonpath = ["."]
+
+[tool.ruff]
+target-version = "py314"
+line-length = 100
+extend-exclude = ["dataset", "judge_simulator.py", "expanded", "judge_local.py"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP"]

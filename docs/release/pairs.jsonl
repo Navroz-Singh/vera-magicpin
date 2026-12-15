@@ -1,0 +1,30 @@
+{"suite": "pairs", "case": "T01", "category": "restaurants", "kind": "active_planning_intent", "audience": "merchant", "expected": "send", "actual": "send", "basis": "Dated eligible record with supporting evidence"}
+{"suite": "pairs", "case": "T02", "category": "gyms", "kind": "active_planning_intent", "audience": "merchant", "expected": "send", "actual": "send", "basis": "Dated eligible record with supporting evidence"}
+{"suite": "pairs", "case": "T03", "category": "salons", "kind": "appointment_tomorrow", "audience": "customer", "expected": "skip", "actual": "skip", "basis": "No confirmed next-day booking"}
+{"suite": "pairs", "case": "T04", "category": "salons", "kind": "appointment_tomorrow", "audience": "customer", "expected": "skip", "actual": "skip", "basis": "No confirmed next-day booking"}
+{"suite": "pairs", "case": "T05", "category": "pharmacies", "kind": "category_seasonal", "audience": "merchant", "expected": "send", "actual": "send", "basis": "Dated eligible record with supporting evidence"}
+{"suite": "pairs", "case": "T06", "category": "dentists", "kind": "cde_opportunity", "audience": "merchant", "expected": "send", "actual": "send", "basis": "Dated eligible record with supporting evidence"}
+{"suite": "pairs", "case": "T07", "category": "pharmacies", "kind": "chronic_refill_due", "audience": "customer", "expected": "send", "actual": "send", "basis": "Dated eligible record with supporting evidence"}
+{"suite": "pairs", "case": "T08", "category": "dentists", "kind": "chronic_refill_due", "audience": "customer", "expected": "skip", "actual": "skip", "basis": "Missing eligible refill and due evidence"}
+{"suite": "pairs", "case": "T09", "category": "dentists", "kind": "competitor_opened", "audience": "merchant", "expected": "send", "actual": "send", "basis": "Dated eligible record with supporting evidence"}
+{"suite": "pairs", "case": "T10", "category": "restaurants", "kind": "competitor_opened", "audience": "merchant", "expected": "skip", "actual": "skip", "basis": "Missing competitor and location evidence"}
+{"suite": "pairs", "case": "T11", "category": "salons", "kind": "curious_ask_due", "audience": "merchant", "expected": "send", "actual": "send", "basis": "Dated eligible record with supporting evidence"}
+{"suite": "pairs", "case": "T12", "category": "restaurants", "kind": "curious_ask_due", "audience": "merchant", "expected": "skip", "actual": "skip", "basis": "No discovery prompt"}
+{"suite": "pairs", "case": "T13", "category": "gyms", "kind": "customer_lapsed_hard", "audience": "customer", "expected": "skip", "actual": "skip", "basis": "15:30 local time precedes preferred evening contact"}
+{"suite": "pairs", "case": "T14", "category": "dentists", "kind": "customer_lapsed_soft", "audience": "customer", "expected": "skip", "actual": "skip", "basis": "No verified lapse and matching permission"}
+{"suite": "pairs", "case": "T15", "category": "pharmacies", "kind": "customer_lapsed_soft", "audience": "customer", "expected": "skip", "actual": "skip", "basis": "No verified lapse and matching permission"}
+{"suite": "pairs", "case": "T16", "category": "salons", "kind": "dormant_with_vera", "audience": "merchant", "expected": "send", "actual": "send", "basis": "Dated eligible record with supporting evidence"}
+{"suite": "pairs", "case": "T17", "category": "restaurants", "kind": "dormant_with_vera", "audience": "merchant", "expected": "skip", "actual": "skip", "basis": "No verified inactivity interval"}
+{"suite": "pairs", "case": "T18", "category": "salons", "kind": "festival_upcoming", "audience": "merchant", "expected": "send", "actual": "send", "basis": "Dated eligible record with supporting evidence"}
+{"suite": "pairs", "case": "T19", "category": "gyms", "kind": "festival_upcoming", "audience": "merchant", "expected": "skip", "actual": "skip", "basis": "Missing event date and audience"}
+{"suite": "pairs", "case": "T20", "category": "pharmacies", "kind": "gbp_unverified", "audience": "merchant", "expected": "send", "actual": "send", "basis": "Dated eligible record with supporting evidence"}
+{"suite": "pairs", "case": "T21", "category": "restaurants", "kind": "ipl_match_today", "audience": "merchant", "expected": "send", "actual": "send", "basis": "Dated eligible record with supporting evidence"}
+{"suite": "pairs", "case": "T22", "category": "restaurants", "kind": "milestone_reached", "audience": "merchant", "expected": "send", "actual": "send", "basis": "Dated eligible record with supporting evidence"}
+{"suite": "pairs", "case": "T23", "category": "restaurants", "kind": "milestone_reached", "audience": "merchant", "expected": "skip", "actual": "skip", "basis": "No target and current value"}
+{"suite": "pairs", "case": "T24", "category": "dentists", "kind": "perf_dip", "audience": "merchant", "expected": "send", "actual": "send", "basis": "Dated eligible record with supporting evidence"}
+{"suite": "pairs", "case": "T25", "category": "salons", "kind": "perf_dip", "audience": "merchant", "expected": "skip", "actual": "skip", "basis": "No decline in the supplied weekly metrics"}
+{"suite": "pairs", "case": "T26", "category": "gyms", "kind": "perf_spike", "audience": "merchant", "expected": "send", "actual": "send", "basis": "Dated eligible record with supporting evidence"}
+{"suite": "pairs", "case": "T27", "category": "pharmacies", "kind": "perf_spike", "audience": "merchant", "expected": "send", "actual": "send", "basis": "Dated eligible record with supporting evidence"}
+{"suite": "pairs", "case": "T28", "category": "dentists", "kind": "recall_due", "audience": "customer", "expected": "send", "actual": "send", "basis": "Dated eligible record with supporting evidence"}
+{"suite": "pairs", "case": "T29", "category": "gyms", "kind": "recall_due", "audience": "customer", "expected": "skip", "actual": "skip", "basis": "No dated service due"}
+{"suite": "pairs", "case": "T30", "category": "dentists", "kind": "regulation_change", "audience": "merchant", "expected": "send", "actual": "send", "basis": "Dated eligible record with supporting evidence"}
